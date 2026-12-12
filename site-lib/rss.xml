@@ -1,4 +1,626 @@
-<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Anteckningar]]></title><description><![CDATA[Obsidian digital garden]]></description><link>http://github.com/dylang/node-rss</link><image><url>site-lib/media/favicon.png</url><title>Anteckningar</title><link/></image><generator>Webpage HTML Export plugin for Obsidian</generator><lastBuildDate>Wed, 11 Mar 2026 21:28:53 GMT</lastBuildDate><atom:link href="site-lib/rss.xml" rel="self" type="application/rss+xml"/><pubDate>Wed, 11 Mar 2026 21:28:39 GMT</pubDate><ttl>60</ttl><dc:creator/><item><title><![CDATA[13]]></title><description><![CDATA[Formulera Lax ekvivalenssats och visa ett exempel på att stabilitet och konsistens medför konvergens för en numerisk metod som approximerar en partiell differentialekvation.Vi börjar med ett rättställt linjärt problem , och har approximationer . Vi inför begreppen
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Anteckningar]]></title><description><![CDATA[Obsidian digital garden]]></description><link>http://github.com/dylang/node-rss</link><image><url>site-lib/media/favicon.png</url><title>Anteckningar</title><link/></image><generator>Webpage HTML Export plugin for Obsidian</generator><lastBuildDate>Sat, 12 Dec 2026 19:55:49 GMT</lastBuildDate><atom:link href="site-lib/rss.xml" rel="self" type="application/rss+xml"/><pubDate>Sat, 12 Dec 2026 19:55:27 GMT</pubDate><ttl>60</ttl><dc:creator/><item><title><![CDATA[Theory summary]]></title><description><![CDATA[Theorem
+A continuous bijection is a homeomorphism it is open it is closed.
+Theorem
+A collection of subsets is a basis for some topology on iff and given and there is with .
+Lemma
+If is first countable, then sequences suffice.
+Theorem
+Second countable first countable and separable.
+Theorem
+Every open subset of an -manifold is an -manifold.
+Example is continuous and bijective but not a homeomorphism.
+Definition: Saturation
+The saturation of is the intersection of all open subsets containing . is saturated if it equals its saturation.
+Theorem: Subspace topology characteristic property
+Given , a map is continuous iff is continuous.
+Theorem: Product topology characteristic property is continuous iff each is continuous.
+Theorem: Disjoint union characteristic property is continuous iff all restrictions to each are continuous.
+Theorem: Quotient topology characteristic property
+Given a quotient map , a map is continuous iff is continuous.
+Theorem
+If are manifolds of dimensions , then is a manifold of dimension .
+Theorem
+Let be either open or closed. Then
+a) If is injective, then it's is an embedding, i.e. maps homeomorphically onto its image.
+b) If is surjective, then it's a quotient map.
+c) If is bijective, then it's a homeomorphism.
+Theorem: Passing to the quotient
+If is a quotient map, then for all continuous that is constant on the fibers of , there is a unique continuous with .
+Definition: Continuous action, action by homeomorphisms
+Let be a topological group acting on . It is a continuous action if the map is continuous as a map from the product space , and an action by homeomorphisms if each individual map is continuous. Definition: Transitive action, free action
+An action is transitive if there is only one orbit.
+An action is free if no element other than the identity fixes any point in .
+Theorem
+Let be a topological group acting on .
+a) If the action is continuous, then it is an action by homeomorphisms.
+b) If has the discrete topology, then the action is continuous iff it is an action by homeomorphisms.
+Lemma: Gluing lemma
+Let be either an arbitrary open cover of or a finite closed cover. Let be continuous maps that agree on overlaps. Then the unique map whose restriction to each is , is continuous.
+Proof idea:
+If all are open, then given an open we have which are all open. The same goes for closed 's where the union is finite and thus closed.
+Infinite closed collection counterexample:
+Take e.g. the singletons; then all maps would be continuous.
+Theorem
+If and are quotient maps that make the same identifications, then there is a unique homeomorphism such that .
+Definition: Precompact (relatively compact)
+A set is called precompact or relatively compact if is compact.
+Definintion: Proper map
+A map is proper if preimages of compact sets are compact.
+Lemma: Closed map lemma
+Suppose is continuous with compact and Hausdorff. Then is closed.
+If is surjective, then it's a quotient map.
+If is injective, then it's an embedding.
+If is bijective, it is a homeomorphism. (2-4 follow immediately from a previous theorem)
+Theorem
+Let be Hausdorff. Then the following are equivalent:
+a) is locally compact.
+b) Each point has a relatively compact neighbourhood.
+c) has a basis of relatively compact open subsets.
+Theorem If contains a dense connected subset, then is connected.
+If is connected, then so is and all subsets with .
+A collection of connected subsets sharing a common point is connected.
+A product of finitely many connected spaces is connected.
+Quotient spaces of connected spaces are connected. Theorem
+Every manifold is locally connected and locally path-connected.
+Theorem
+Let be locally path connected. Then
+6. Every path component of is open.
+7. The path components of are equal to its components.
+8. is connected iff it is path connected.
+Theorem
+Every manifold is locally compact.
+Definition: -simplex
+A -simplex is the complex hull of affinely independent vectors .
+A face of is a simplex spanned by a subset of . The dimensional faces are called its boundary faces.
+Definition: Simplicial complex
+A (Euclidean) simplicial complex is a collection of simplices in , satisfying If , then each face of is in .
+The intersection of any two simplices in is either empty or a face of each. is locally finite, that is, for all there is a neighbourhood intersecting only finitely many simplices in . The dimension of is the maximum dimension of the simplices in .
+The -skeleton of is the subcomplex of simplices of with dimension at most .
+The polyhedron of the union of the simplices in , denoted .
+Definition: Triangulation
+A triangulation of a space is a homeomorphism between and the polyhedron of some simplicial complex. If such exists, is called triangulable.
+Theorem
+Every -manifold is triangulable to a dimensional simplicial complex in which every -simplex is a face of exactly two -simplices.
+Definition: Regular coordinate ball
+A regular coordinate ball is a coordinate ball such that there exists a neighbourhood of and a homeomorphism taking to and to for some .
+Definition: Connected sum
+Given connected manifolds and regular coordinate balls , let and , and let be a homeomorphism. The connected sum of and is the adjunction space denoted .
+Theorem
+Given single-faced polygonal presentations of surfaces and , the polygonal presentation formed by concatenating the edges of and after each other is a polygonal presentation of .
+Theorem
+Every compact surface admits a polygonal presentation.
+Theorem: Classification of compact connected surfaces
+Every nonempty, compact, connected surface is homeomorphic to either
+a) The sphere ,
+b) A connected sum of one or more copies of , or
+c) A connected sum of one or more copies of ,
+and no two on this list are homeomorphic.
+Remark
+Taking a connected sum with the sphere does nothing.
+Lemma Lemma Definition: Retraction
+A retraction is a morphism that permits a right inverse, whereas a section is a morphism that permits a left inverse.
+A deformation retraction is a retraction with such that .
+A strong deformation retraction is a deformation retraction where is homotopic to relative to , that is, if there exists a homotopy that is stationary on .
+Lemma: Square lemma
+Given continuous, and we have .
+Lemma
+Let be continuous and . For , let be the path in defined by , and let be change-of-base-point isomorphism. Then .
+Theorem: Homotopy invariance of If is a homotopy equivalence, then is an isomorphism.
+Theorem
+Proof idea: Use homomorphisms induced by the projections , show injectivity and surjectivity manually.
+Theorem is a strong deformation retract of (i.e. has a strong deformation retraction from) and .
+Definition: Lebesgue number
+Given an open cover of a metric space, a number is called a Lebesgue number for if every set whose diameter is less than is contained in one of the sets in .
+Lemma: Lebesgue number lemma
+Every open cover of a compact metric space has a Lebesgue number.
+Theorem
+The fundamental group of any manifold is countable.
+Theorem
+Let be a path and any point in the fiber of over . Then there exists a unique lift of such that , and all other lifts differ from by addition of an integer constant.
+Definition: Winding number
+Let be a loop and be any lift. The winding number of is .
+Theorem
+Two loops in based at the same point are path-homotopic iff they have the same winding number.
+Theorem: Seifert-Van Kampen
+Let cover , with , , and path connected. Let and define by where are the inclusions of into and . Then where is the normal closure of .
+Definition: Nondegenerate base point
+A point is a nondegenerate base point if has a neighbourhood that admits a strong deformation retraction onto .
+Remark
+Every point in a manifold is a nondegenerate base point.
+Theorem
+Let be spaces with nondegenerate base points . The map induced by is an isomorphism, where is the equivalence class of the base points .
+Proof idea: Since basepoints are nondegenerate, we can use Seifert Van Kampen repeatedly around basepoints, always with simply connected intersections and thus we just get free products all the way.
+Theorem
+Every finite tree is contractible and thus simply connected.
+Theorem
+The fundamental group of a finite connected graph based at a vertex is the free group on the path classes formed by choosing a spanning tree which is simply connected, and then for all edges from to outside the spanning tree, form a loop by walking from to inside , traverse , then walk back from to inside .
+Theorem
+If a disk (a closed -cell) is attached to a space along an attaching map to form a new space , then the fundamental group of is formed by adding the relation that walking around in does nothing.
+Remark
+If an -ball (closed -cell) for is attached to a space, then nothing happens because it must be attached to a simply connected part since its boundary is simply connected.
+Theorem
+Let be a space with polygonal presentation with one face such that all vertices collapse into a single point. Then Proof idea: First consider just the boundary; since all points collapse into one, we get loops from a single point, i.e. . We then attach a disk along the boundary of the polygon, which collapses the loop formed by walking around the whole boundary into the identity.
+Theorem: Fundamental groups of connected compact surfaces . Abelianizations: Definition: Covering map
+A covering map is a continuous surjective map where is connected and locally path-connected, and every point of has an evenly covered neighbourhod. is the covering of , and is the base of the covering.
+Theorem Every covering map is a local homeomorphism, open, and a quotient map.
+Injective covering map homeomorphism.
+Finite products of covering maps are covering maps.
+Restrictions of covering maps to a saturated, connected, open subset is a covering map onto its image. Theorem
+For any covering map , the cardinality of the fibers are the same for all fibers.
+Proof idea: Given an evenly covered open set , the cardinalities of the fibers inside are clearly the same. Thus the set of points in whose fiber-cardinalities are the same as is open. The different fiber-cardinalities thus form an open partition of , but is connected since is, so there can only be one.
+Theorem: Unique lifting property
+Let be a covering map. Suppose is connected, and let be any continuous map, and be lifts of that agree at some point of . Then .
+Proof idea: Consider the set where and the set . Let and let be an open evenly covered nbd of , and let be the sheets containing and , respectively. Also let . Since and map homeomorphically onto , for all there are unique and such that , meaning we must have and .
+If , then meaning , so ; thus , and we conclude that is open. Similarly, if , then meaning , so ; thus , and we conclude that is open. It follows that is clopen, but is assumed to be connected, so if contains a point then .
+Theorem: Homotopy lifting property
+Let be a covering map, and let be a locally connected space. Suppose are continuous and that is a homotopy from to , and suppose is a lift of . Then there exists a unique lift of to a homotopy satisfying . Furthermore, if is stationary on some subset , then so is .
+Proof idea: Fix a . Then restricts to a path from to . For each , choose an evenly covered nbd of . By compactness of , select finitely many such that cover . Inside each , the corresponding path in is forced, and since they overlap and are finite, we get a full, forced lift of to . These make up . Uniqueness and stationarity follow from the unique lifting property.
+Corollary: Path lifting property
+Let be a covering map. Suppose is any path, and is any point in the fiber of over . Then there exists a unique lift of such that .
+Theorem: Monodromy theorem
+Let be a covering map. Suppose and are paths in with the same initial point and same terminal point, and are their lifts with the same initial point . Then Proof idea: If then just project the homotopy down. If instead , then use the homotopy lifting property to get a homotopy in starting at . To see that this is a path homotopy, consider the path traced by an endpoint; it is stationary in so by the unique lifting property, it corresponds to the stationary path in . Similarly, unique lifting gives that it ends at .
+Theorem: Injectivity theorem
+Let be a covering map. For any point , the induced homomorphism is injective.
+Proof idea: Follows from applying the monodromy theorem to the constant path and a path in the kernel of .
+Theorem: Lifting criterion
+Let be a covering map, let be connected and locally path-connected, and let be continuous. Given and such that , the map has a unique lift such that if and only if the subgroup is contained in .
+Corollary: Lifting maps from simply connected
+If is a covering map and is simply connected and locally path-connected, then every continuous map has a lift to . Given any , the lift can be chosen to take to any point in the fiber over .
+Corollary: Lifting maps to simply connected
+Let be a covering map where is simply connected, and let be connected and locally path-connected. A continuous map then has a lift to if and only if is the zero homomorphism for some base point . If this is the case, then the lift can be chosen to take to any point in the fiber over .
+Definition: Covering homomorphism
+Let and be coverings. A covering homomorphism from to is a continuous map such that . If is a homeomorphism, it is called a covering isomorphism, deck transformation or covering transformation. Two coverings are isomorphic if there is a covering isomorphism between them.
+Theorem
+Let and be coverings.
+3. Two covering homomorphisms from to that agree at some point of are equal.
+4. Every covering homomorphism is itself a covering map.
+Theorem
+Let and be coverings.
+5. Given and such that , there exists a (necessarily unique) covering isomorphism from to taking to if and only if .
+6. The coverings and are isomorphic if and only if for some , the conjugacy classes of the subgroups of induced by and are the same. If this is the case, these conjugacy classes are the same for every .
+Theorem Let be a covering with simply connected. If is any covering, then there exists a covering map such that .
+Any two simply connected coverings of the same space are isomorphic. Theorem
+Every connected and locally path connected, semilocally simply connected space has a universal covering space.
+Theorem
+Let be a covering map. If two automorphisms of agree at a single point, then they are identical.
+The group acts freely on by homeomorphisms. Definintion: Normal covering
+A covering is called normal if the induced subgroup is a normal subgroup of , for some .
+Theorem
+If is a normal covering, then for any and , This automorphism is induced by the map where , where uses the monodromy action.
+Corollary
+If is a covering map and is simply connected, then by the isomorphism where , using the monodromy action.
+Theorem
+For any covering map , the action of on is a covering space action.
+Definition: Effective/faithful action
+An action is effective or faithful if no two elements act exactly the same, or equivalently, if .
+Definition: Monodromy action
+Let be a covering map, and . There is a transitive right action of on the fiber called the monodromy action, given by for and .
+Theorem: Covering space quotient theorem
+Let be a connected, locally path-connected space, and let a group act effectively on by homeomorphisms. Then the quotient map is a covering map if and only if the action is a covering space action. In this case, is a normal covering map, and , considered as a group of homeomorphisms of .
+Corollary
+If is simply connected and is a covering space action, then .
+Theorem
+Let be a discrete subgroup of a connected and locally path-connected topological group . Then the action of on by right translations is a covering space action, so the quotient map is a normal covering map.
+Corollary
+Let be connected and locally path-connected topological groups, and let be a surjective group homomorphism with discrete kernel. If is an open or closed map, then it is a normal covering map.
+Theorem: Classification of coverings
+Let be a space that has a universal covering space, and let be any base point. Then there is a one-to-one correspondence between isomorphism classes of coverings of and conjugacy classes of subgroups of . The correspondence associates each covering with the conjugacy class of its induced subgroup.
+Corollary
+Let be a universal covering, and any base point. Given a subgroup , let be the corresponding subgroup of . Then descends to a continuous map which is a covering map whose induced subgroup is .
+]]></description><link>matematik/topology/mm7052/for-exam/theory-summary.html</link><guid isPermaLink="false">Matematik/Topology/MM7052/For exam/Theory summary.md</guid><pubDate>Sat, 12 Dec 2026 19:54:57 GMT</pubDate></item><item><title><![CDATA[Finite Fields]]></title><description><![CDATA[Theorem
+Let be a finite field. Then
+a) . contains as its prime subfield.
+b) , where .
+c) is a splitting field of over . In fact, its elements are precisely the different zeroes of .
+Proof:
+a) Since is finite, so is its prime subfield . for some prime , and .
+b) Since is finite, . Since is a vector space over with dimension , it has elements.
+c) The unit group is of order , and by Fermat, for every , meaning for every . Zero also clearly satisfies this. Now let . Since cannot have more than roots, the elements of are in fact all roots of , and the roots must be pairwise distinct.
+In practice, we construct by finding an irreducible of degree , and let Theorem: Construction of finite fields
+Let , prime, and .
+a) There is a field with .
+b) is unique up to -isomorphisms.
+Definition
+Let be a field.
+a) is a multiple zero of b) The derivation map on is Notice that is a linear map but not a ring homomorphism.Theorem
+Let be a field, and , and such that . Then is a multiple root of if and only if .
+Proof:
+If , then . Then, for some maximal , for some such that . Then If is a multiple root, then , meaning is a root of . If is not a multiple root, then and so .
+Proof of <a class="original-internal-link" href="#^80585f" data-href="#^80585f" aria-label="^80585f" data-tooltip-position="top" target="_self" rel="noopener nofollow" style="display: none;">Theorem</a><a class="internal-link mathLink-internal-link" href="#^80585f" data-href="#^80585f" aria-label="^80585f" data-tooltip-position="top" target="_self" rel="noopener nofollow">Theorem</a>
+a) Let be an algebraic closure of , and . Taking derivatives on yields . Hence has no multiple roots in . Hence has distinct roots in . Hence define Now check that is indeed a field: let , i.e. and . Then
+1. The last equality is true because if is even then meaning is the same as .
+2. .
+b) Due to uniqueness of splitting fields.
+]]></description><link>matematik/groups-and-rings/lecture-notes/finite-fields.html</link><guid isPermaLink="false">Matematik/Groups and rings/Lecture notes/Finite Fields.md</guid><pubDate>Wed, 04 Nov 2026 12:29:18 GMT</pubDate></item><item><title><![CDATA[Discrete mathematics]]></title><description><![CDATA[
+<a class="original-internal-link" href="matematik/discrete-mathematics/sets.html" data-href="Sets" target="_self" rel="noopener nofollow" style="display: none;">Sets</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/sets.html" data-href="Sets" target="_self" rel="noopener nofollow">Sets</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/the-logical-framework.html" data-href="The logical framework" target="_self" rel="noopener nofollow" style="display: none;">The logical framework</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/the-logical-framework.html" data-href="The logical framework" target="_self" rel="noopener nofollow">The logical framework</a> <br><a class="original-internal-link" href="matematik/discrete-mathematics/natural-numbers.html" data-href="Natural numbers" target="_self" rel="noopener nofollow" style="display: none;">Natural numbers</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/natural-numbers.html" data-href="Natural numbers" target="_self" rel="noopener nofollow">Natural numbers</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/induction.html" data-href="Induction" target="_self" rel="noopener nofollow" style="display: none;">Induction</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/induction.html" data-href="Induction" target="_self" rel="noopener nofollow">Induction</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/minimality-and-maximality.html" data-href="Matematik/Discrete mathematics/Minimality and maximality" target="_self" rel="noopener nofollow" style="display: none;">Matematik/Discrete mathematics/Minimality and maximality</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/minimality-and-maximality.html" data-href="Matematik/Discrete mathematics/Minimality and maximality" target="_self" rel="noopener nofollow">Matematik/Discrete mathematics/Minimality and maximality</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/counting.html" data-href="Counting" target="_self" rel="noopener nofollow" style="display: none;">Counting</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/counting.html" data-href="Counting" target="_self" rel="noopener nofollow">Counting</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/infinite-sets.html" data-href="Infinite sets" target="_self" rel="noopener nofollow" style="display: none;">Infinite sets</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/infinite-sets.html" data-href="Infinite sets" target="_self" rel="noopener nofollow">Infinite sets</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/relations.html" data-href="Relations" target="_self" rel="noopener nofollow" style="display: none;">Relations</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/relations.html" data-href="Relations" target="_self" rel="noopener nofollow">Relations</a> <br><a class="original-internal-link" href="matematik/discrete-mathematics/integers.html" data-href="Integers" target="_self" rel="noopener nofollow" style="display: none;">Integers</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/integers.html" data-href="Integers" target="_self" rel="noopener nofollow">Integers</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/divisibility.html" data-href="Divisibility" target="_self" rel="noopener nofollow" style="display: none;">Divisibility</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/divisibility.html" data-href="Divisibility" target="_self" rel="noopener nofollow">Divisibility</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/representations-of-integers.html" data-href="Representations of integers" target="_self" rel="noopener nofollow" style="display: none;">Representations of integers</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/representations-of-integers.html" data-href="Representations of integers" target="_self" rel="noopener nofollow">Representations of integers</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/greatest-common-divisor.html" data-href="Greatest common divisor" target="_self" rel="noopener nofollow" style="display: none;">Greatest common divisor</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/greatest-common-divisor.html" data-href="Greatest common divisor" target="_self" rel="noopener nofollow">Greatest common divisor</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/prime-numbers.html" data-href="Prime numbers" target="_self" rel="noopener nofollow" style="display: none;">Prime numbers</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/prime-numbers.html" data-href="Prime numbers" target="_self" rel="noopener nofollow">Prime numbers</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/rational-numbers.html" data-href="Rational numbers" target="_self" rel="noopener nofollow" style="display: none;">Rational numbers</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/rational-numbers.html" data-href="Rational numbers" target="_self" rel="noopener nofollow">Rational numbers</a> <br><a class="original-internal-link" href="matematik/discrete-mathematics/combinatorics.html" data-href="Combinatorics" target="_self" rel="noopener nofollow" style="display: none;">Combinatorics</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/combinatorics.html" data-href="Combinatorics" target="_self" rel="noopener nofollow">Combinatorics</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/euler's-function.html" data-href="Euler's function" target="_self" rel="noopener nofollow" style="display: none;">Euler's function</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/euler's-function.html" data-href="Euler's function" target="_self" rel="noopener nofollow">Euler's function</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/words-and-selections.html" data-href="Words and selections" target="_self" rel="noopener nofollow" style="display: none;">Words and selections</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/words-and-selections.html" data-href="Words and selections" target="_self" rel="noopener nofollow">Words and selections</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/permutations.html" data-href="Matematik/Discrete mathematics/Permutations" target="_self" rel="noopener nofollow" style="display: none;">Matematik/Discrete mathematics/Permutations</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/permutations.html" data-href="Matematik/Discrete mathematics/Permutations" target="_self" rel="noopener nofollow">Matematik/Discrete mathematics/Permutations</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/unordered-selections.html" data-href="Unordered selections" target="_self" rel="noopener nofollow" style="display: none;">Unordered selections</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/unordered-selections.html" data-href="Unordered selections" target="_self" rel="noopener nofollow">Unordered selections</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/the-sieve-principle.html" data-href="The Sieve principle" target="_self" rel="noopener nofollow" style="display: none;">The Sieve principle</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/the-sieve-principle.html" data-href="The Sieve principle" target="_self" rel="noopener nofollow">The Sieve principle</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/möbius-function.html" data-href="Möbius function" target="_self" rel="noopener nofollow" style="display: none;">Möbius function</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/möbius-function.html" data-href="Möbius function" target="_self" rel="noopener nofollow">Möbius function</a> <br><a class="original-internal-link" href="matematik/discrete-mathematics/partitions.html" data-href="Matematik/Discrete mathematics/Partitions" target="_self" rel="noopener nofollow" style="display: none;">Matematik/Discrete mathematics/Partitions</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/partitions.html" data-href="Matematik/Discrete mathematics/Partitions" target="_self" rel="noopener nofollow">Matematik/Discrete mathematics/Partitions</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/multinomial-numbers.html" data-href="Multinomial numbers" target="_self" rel="noopener nofollow" style="display: none;">Multinomial numbers</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/multinomial-numbers.html" data-href="Multinomial numbers" target="_self" rel="noopener nofollow">Multinomial numbers</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/partitions-of-integers.html" data-href="Partitions of integers" target="_self" rel="noopener nofollow" style="display: none;">Partitions of integers</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/partitions-of-integers.html" data-href="Partitions of integers" target="_self" rel="noopener nofollow">Partitions of integers</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/classification-of-permutations.html" data-href="Classification of permutations" target="_self" rel="noopener nofollow" style="display: none;">Classification of permutations</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/classification-of-permutations.html" data-href="Classification of permutations" target="_self" rel="noopener nofollow">Classification of permutations</a> <br><a class="original-internal-link" href="matematik/discrete-mathematics/congruence.html" data-href="Congruence" target="_self" rel="noopener nofollow" style="display: none;">Congruence</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/congruence.html" data-href="Congruence" target="_self" rel="noopener nofollow">Congruence</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/latin-squares.html" data-href="Latin squares" target="_self" rel="noopener nofollow" style="display: none;">Latin squares</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/latin-squares.html" data-href="Latin squares" target="_self" rel="noopener nofollow">Latin squares</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/chinese-remainder-theorem.html" data-href="Chinese Remainder Theorem" target="_self" rel="noopener nofollow" style="display: none;">Chinese Remainder Theorem</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/chinese-remainder-theorem.html" data-href="Chinese Remainder Theorem" target="_self" rel="noopener nofollow">Chinese Remainder Theorem</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/error-correcting-codes.html" data-href="Error correcting codes" target="_self" rel="noopener nofollow" style="display: none;">Error correcting codes</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/error-correcting-codes.html" data-href="Error correcting codes" target="_self" rel="noopener nofollow">Error correcting codes</a> <br><a class="original-internal-link" href="matematik/discrete-mathematics/graphs.html" data-href="Graphs" target="_self" rel="noopener nofollow" style="display: none;">Graphs</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/graphs.html" data-href="Graphs" target="_self" rel="noopener nofollow">Graphs</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/paths-and-cycles.html" data-href="Paths and cycles" target="_self" rel="noopener nofollow" style="display: none;">Paths and cycles</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/paths-and-cycles.html" data-href="Paths and cycles" target="_self" rel="noopener nofollow">Paths and cycles</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/trees.html" data-href="Trees" target="_self" rel="noopener nofollow" style="display: none;">Trees</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/trees.html" data-href="Trees" target="_self" rel="noopener nofollow">Trees</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/graph-colouring.html" data-href="Graph colouring" target="_self" rel="noopener nofollow" style="display: none;">Graph colouring</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/graph-colouring.html" data-href="Graph colouring" target="_self" rel="noopener nofollow">Graph colouring</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/bipartite-graphs.html" data-href="Bipartite graphs" target="_self" rel="noopener nofollow" style="display: none;">Bipartite graphs</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/bipartite-graphs.html" data-href="Bipartite graphs" target="_self" rel="noopener nofollow">Bipartite graphs</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/edge-colouring.html" data-href="Edge colouring" target="_self" rel="noopener nofollow" style="display: none;">Edge colouring</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/edge-colouring.html" data-href="Edge colouring" target="_self" rel="noopener nofollow">Edge colouring</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/latin-rectangles.html" data-href="Latin rectangles" target="_self" rel="noopener nofollow" style="display: none;">Latin rectangles</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/latin-rectangles.html" data-href="Latin rectangles" target="_self" rel="noopener nofollow">Latin rectangles</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/matchings.html" data-href="Matchings" target="_self" rel="noopener nofollow" style="display: none;">Matchings</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/matchings.html" data-href="Matchings" target="_self" rel="noopener nofollow">Matchings</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/directed-graphs.html" data-href="Directed graphs" target="_self" rel="noopener nofollow" style="display: none;">Directed graphs</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/directed-graphs.html" data-href="Directed graphs" target="_self" rel="noopener nofollow">Directed graphs</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics/networks-and-flows.html" data-href="Networks and flows" target="_self" rel="noopener nofollow" style="display: none;">Networks and flows</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/networks-and-flows.html" data-href="Networks and flows" target="_self" rel="noopener nofollow">Networks and flows</a>
+]]></description><link>matematik/discrete-mathematics.html</link><guid isPermaLink="false">Matematik/Discrete mathematics.md</guid><pubDate>Tue, 29 Sep 2026 08:28:52 GMT</pubDate></item><item><title><![CDATA[Classification of permutations]]></title><description><![CDATA[<a class="tag is-unresolved" href=".?query=tag:matematik-discmath" target="_self" rel="noopener nofollow" data-href="#matematik-discmath">#matematik-discmath</a> <br>Definition: Type
+Let . The type of is the partition of corresponding to the sizes of the <a class="original-internal-link" href="matematik/discrete-mathematics/permutations.html#^2310b0" data-href="Matematik/Discrete mathematics/Permutations#^2310b0" aria-label="Matematik/Discrete mathematics/Permutations > ^2310b0" data-tooltip-position="top" target="_self" rel="noopener nofollow" style="display: none;">Cycles</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics/permutations.html#^2310b0" data-href="Matematik/Discrete mathematics/Permutations#^2310b0" aria-label="Matematik/Discrete mathematics/Permutations > ^2310b0" data-tooltip-position="top" target="_self" rel="noopener nofollow">Cycles</a> of .
+Definition: Conjugate permutations
+Let . If there exists a permutation such that we say that and are conjugate.
+Theorem
+Let . Then and are conjugate if and only if they have the same type.
+Proof:
+: Let such that . We see that , meaning any -cycle of has a corresponding -cycle of which is just the image of on the cycle.
+: We want to construct a such that . For each subset on which is a -cycle there is a corresponding on which is a -cycle. Let and . Then define for every . We then get that We see then that on is a bijection to , so when this is done for every and corresponding , we get a bijection which satisfies .
+Definition: Transposition
+A transposition is a permutation which only interchanges two elements, meaning it has only one -cycle and the rest -cycles.
+We quickly see that any cycle can be written as a composition of transpositions, for example, . Since any permutation is the composition of cycles, any permutation is the composition of transpositions.Notation
+For any we denote the number of cycles of by .
+Lemma
+For any and transposition , is either or .
+Proof:
+We have two cases: either transposes elements in a single cycle of , or elements in different cycles of . In the first case, suppose we have a transposition of and , meaning we have since and , meaning . In the second case, suppose we have a transposition of and , meaning we have since and , meaning .
+Theorem
+Let be the composition of transpositions and also the composition of compositions. Then and have the same parity.
+Proof:<br>
+Follows from <a class="original-internal-link" href="#^368ef8" data-href="#^368ef8" aria-label="^368ef8" data-tooltip-position="top" target="_self" rel="noopener nofollow" style="display: none;">Lemma</a><a class="internal-link mathLink-internal-link" href="#^368ef8" data-href="#^368ef8" aria-label="^368ef8" data-tooltip-position="top" target="_self" rel="noopener nofollow">Lemma</a> since adding or removing from the total number of cycles must be done an even amount of times when going from the first composition of transpositions to the second, for the total number of cycles to be unchanged.
+Definition: Even permutation, odd permutation
+A permutation is even if it is the composition of an even number of transpositions, otherwise odd.
+The sign of a permutation , denoted , is if it is odd, otherwise .
+We notice that if can be written as transpositions and can be written as transpositions, then .Theorem
+For any integer exactly half of the permutations in are even and exactly half of them are odd.
+Proof:
+Let be all unique even permutations of . Then take any transposition . We see that are all odd, and that if , then , so they are all unique. Now for any odd we know is even, meaning for some , meaning , but so meaning every odd permutation is among .
+]]></description><link>matematik/discrete-mathematics/classification-of-permutations.html</link><guid isPermaLink="false">Matematik/Discrete mathematics/Classification of permutations.md</guid><pubDate>Wed, 23 Sep 2026 09:48:06 GMT</pubDate></item><item><title><![CDATA[Anteckningar]]></title><description><![CDATA[
+<a class="original-internal-link" href="matematik/linjär-algebra.html" data-href="Linjär algebra" target="_self" rel="noopener nofollow" style="display: none;">Linjär algebra</a><a class="internal-link mathLink-internal-link" href="matematik/linjär-algebra.html" data-href="Linjär algebra" target="_self" rel="noopener nofollow">Linjär algebra</a>
+<br><a class="original-internal-link" href="matematik/discrete-mathematics.html" data-href="Discrete mathematics" target="_self" rel="noopener nofollow" style="display: none;">Discrete mathematics</a><a class="internal-link mathLink-internal-link" href="matematik/discrete-mathematics.html" data-href="Discrete mathematics" target="_self" rel="noopener nofollow">Discrete mathematics</a>
+<br><a class="original-internal-link" href="matematik/groups-and-rings,-lectures.html" data-href="Groups and rings, Lectures" target="_self" rel="noopener nofollow" style="display: none;">Groups and rings, Lectures</a><a class="internal-link mathLink-internal-link" href="matematik/groups-and-rings,-lectures.html" data-href="Groups and rings, Lectures" target="_self" rel="noopener nofollow">Groups and rings, Lectures</a>
+<br><a class="original-internal-link" href="matematik/optimization.html" data-href="Optimization" target="_self" rel="noopener nofollow" style="display: none;">Optimization</a><a class="internal-link mathLink-internal-link" href="matematik/optimization.html" data-href="Optimization" target="_self" rel="noopener nofollow">Optimization</a>
+]]></description><link>index.html</link><guid isPermaLink="false">index.md</guid><pubDate>Thu, 23 Jul 2026 21:00:01 GMT</pubDate></item><item><title><![CDATA[Measure spaces]]></title><description><![CDATA[Definition: Ring
+A ring on a set is a collection where , is a -ring if Definition: Algebra
+An algebra on a set is a ring where . is a -algebra if it is a -ring.
+Definition: Measure
+A measure on a -algebra is a map such that for all If are pairwise disjoint, then Definition: Elementary sets
+Given an interval , its measure is A subset is elementary if it is the union of finitely many intervals. The set of elementary subsets of is denoted .
+Definition: Outer measure
+Let . The outer measure of is Definition: Measurable set
+A subset is -measurable if for all , is the set of measurable subsets of . Let . Then is the Lebesgue -algebra, and is the Lebesgue measure, and is the Lebesgue measure space.
+Definition: Measurable function
+A map is measurable if the set is measurable, for all .
+Definition: Simple functions
+Let be measurable and and define If , then is a simple function and we let Furthermore, if is measurable and is simple, then Finally, if is nonnegative with measurable, then is integrable on if .
+Theorem
+Let be a sequence of measurable nonnegative maps on such that for all . If pointwise, then Theorem
+Let be a sequence of measurable nonnegative maps on such that there exists an integrable map with , and let . Then Theorem: Riemann-Lebesgue
+If on , then on and Furthermore, if is bounded on , then if and only if is continuous almost everywhere.
+Proof idea:
+Take a sequence of refined partitions whose largest subintervals go to . Let and be the respective step functions. Then for all , and is increasing whereas is decreasing. Thus and for some which also satisfy . Since is bounded, by the dominated convergence theorem, Since and are step functions, they are Lebesgue integrable and Since is Riemann integrable, these are equal and thus almost everywhere and . Since and are Lebesgue measurable it follows that is too and that .
+For the second part, look at oscillations; the limit of the diameter of the images of neighborhoods of a point, as the neighborhood's diamater goes to . is continuous in iff its oscillation in is . Note that the endpoints in all together are countable, so their measure is . Whenever , its oscillation is .
+: If , then almost everywhere meaning we have zero oscillation i.e. continuity almost everywhere.
+: If is bounded, and continuous almost everywhere, then almost everywhere meaning the upper and lower sums converge to the same limit, i.e. Riemann integrability.
+Definition: if is measurable and On these we define the -norm Theorem
+If , then and Proof:
+We have Now use the -formula: with , and we get for all , which means , that is, Theorem
+If , then .
+Proof:
+We have Defining on becomes a metric when quotienting by the equivalence relation of being equal almost everywhere. With some abuse of notation we will consider to be a metric on itself to talk about for example convergence.Theorem is a complete metric space.
+Theorem
+The continuous maps are dense in on .
+]]></description><link>matematik/real-analysis/raw-notes/measure-spaces.html</link><guid isPermaLink="false">Matematik/Real analysis/Raw notes/Measure spaces.md</guid><pubDate>Tue, 26 May 2026 11:58:57 GMT</pubDate></item><item><title><![CDATA[Differentiation]]></title><description><![CDATA[Definition: Derivative
+Let and let . The derivative of is a map defined by wherever the limit exists and lies in .
+If is defined in , we say that is differentiable in .
+Theorem
+Let be differentiable. Then is continuous.
+Proof:
+We have for every .
+Definition: Local maximum/minimum
+Let be a metric space and . We say that has a local maximum in if there exists a such that for every .
+Theorem
+Let have a local maximum and be differentiable in . Then .
+Proof:
+We have so we must have .
+Rolles theorem
+Let be continuous on , differentiable on and . Then there exists a point where .
+Proof:
+If is constant, the result is clear. Otherwise, there exists either a global maximum or global minimum different from ; WLOG, let be a global maximum where . Then is also a local maximum, so .
+Mean value theorem
+Let be continuous on and differentiable on . Then there exists a point where Proof:
+Let . Then is continuous on , differentiable on and , so by Rolles theorem, there exists a point where , and we have Generalized mean value theorem
+Let be continuous on and differentiable on . Then there exists a point where Proof:
+Let Then is continuous on and differentiable on , and we have and By Rolles theorem there exists a point where meaning Theorem
+Let be differentiable on . Then If for every , then is increasing.
+If for every , then is constant.
+If for every , then is decreasing. Proof: If is not increasing the MVT gives a point where .
+If is not constant the MVT gives a point where .
+If is not decreasing the MVT gives a point where . Theorem
+Let be differentiable and let such that . Then there exists a point where .
+Proof:
+Let . Then so and . Thus there exists a point where and a point where , meaning there exists a global minimum of in ; let that point be . Then meaning .
+Corollary
+If is differentiable, then does not have any discontinuities of the first kind.
+Theorem: L'Hopital
+Let be differentiable on and for every . Furthermore, assume and when or that when . Then Proof:
+Idea: Use generalized mean value theorem and take limits; any strict upper bound on the derivative quotient becomes a non-strict upper bound on the other quotient, when taking limits.
+First, assume . Then, take some such that and take some such that . Then, there exists a such that for every . If , by the generalized mean value theorem there exists a with If when we get for every . If instead when , we can fix and choose with for every . We then have As we get Thus, for every there exists such that for every .
+In the same way, if then for every there exists such that for every .
+Taylor's formula
+Let such that is continuous on and exists on . Then, if and are distinct points on and then there exists a between and such that Proof:
+Since , there exists such that . Let is constructed such that for all , so it follows that for all . We know , so by Rolles theorem, for some between and . Repeating Rolles theorem, we finally get for some between and . This means ]]></description><link>matematik/real-analysis/raw-notes/differentiation.html</link><guid isPermaLink="false">Matematik/Real analysis/Raw notes/Differentiation.md</guid><pubDate>Sat, 23 May 2026 22:00:03 GMT</pubDate></item><item><title><![CDATA[Implicit function theorem]]></title><description><![CDATA[Let be from to , and let such that . Let and suppose is invertible. Then
+There are open and with and such that there for every exists a unique with and .
+With as above, is from to , and .
+Proof ():
+Idea: Define and apply the inverse function theorem. For the last part, define and differentiate , use that the derivative must be on the acquired set where .
+Let for . Then is invertible and is . By the inverse function theorem, is invertible on some open neighborhood of , and is open with . Let be the set of such that . Then , and is open since is. If now , then for some , meaning . Suppose with the same that . Then but since is injective, we must have , which proves uniqueness.
+Let from . Then is by the inverse function theorem. Since , we get that is too. Finally, let . Then for and . We know in . The chain rule gives When we get and thus . Thus It follows from this and by the definition of that for every and thus Intuition: Consider a subset of defined by , where . Intuitively, this leaves degrees of freedom, so we question when this subset can be uniquely parameterised by in . And intuitively, this works locally if the -derivative of is invertible, as this gives the necessary change in to keep .]]></description><link>matematik/real-analysis/raw-notes/implicit-function-theorem.html</link><guid isPermaLink="false">Matematik/Real analysis/Raw notes/Implicit function theorem.md</guid><pubDate>Fri, 22 May 2026 19:07:05 GMT</pubDate></item><item><title><![CDATA[Inverse function theorem]]></title><description><![CDATA[Let from some open to . If is invertible for some , with , then there are open neighborhoods of and , respectively, such that is injective on and , that is, exists. Furthermore, .Proof:
+Idea:
+First choose to restrict enough to keep invertible. For every point in the subdomain, introduce Gauss Newton-like iteration toward it. Prove that it has Lipschitz constant on .
+Injectivity: It follows from Lipschitz that fixed points are unique, i.e. injectivity of .
+Openness: Given a in the image, make a closed ball in containing its preimage. Show that the Gauss Newton like iterations map this preimage ball to itself, given that the target is sufficiently close to . It follows from Banach that there is a fixed point, giving existence i.e. the ball around is contained in the image of .
+Continuous differentiability: Consider changing an image point with some . There is a corresponding change in the domain point . Use the Lipschitz criterion of the Gauss Newton operator to establish an upper bound on as a function of . Then prove using the definition that , utilising that implies . It follows from this that since , and linear map inversion are continuous, is. Let . We know that is invertible if . Since is continuous, there is a neighborhood where Let . For every , let Then, for we have It follows from the mean value inequality that since is convex, for , Injectivity: Note that given a and , . By the Lipschitz criterion above, has at most one fixpoint in , so indeed is injective on .Openness: Let . Let such that . Let . By the Lipschitz criterion established, if , then is contraction on . We then have for , There is thus a such that for , That is, . Thus is a contraction on for which there exists a fixpoint where , so , meaning , so indeed is open.Continuous differentiability: We thus have a with . Take some . Then there are with . We then get We know has an inverse, call it . Then As , so this goes to , so indeed . Since and are continuous and linear map inversion is continuous, is continuous and .]]></description><link>matematik/real-analysis/raw-notes/inverse-function-theorem.html</link><guid isPermaLink="false">Matematik/Real analysis/Raw notes/Inverse function theorem.md</guid><pubDate>Fri, 22 May 2026 18:23:54 GMT</pubDate></item><item><title><![CDATA[Analytic functions and special functions]]></title><description><![CDATA[Recall that a power series converges aboslutely in where .Theorem
+Let with convergence in . Then the series converges uniformly on any for . Furthermore, is continuous and differentiable on and Proof:
+Let . With we have , so by the -test we have uniform convergence on . Each partial sum is continuously differentiable on any , and so since we have and thus the converge uniformly on every . It follows that is differentiable with Theorem
+For every , Proof:
+Whenever we have meaning Theorem
+For every , Proof:
+Whenever we have for some , and . We get Theorem: is algebraically closed
+Let with and . Then for some .
+Proof:
+Idea: takes its lowest abslute value at some point , assume it is not . Shift so that is , and write the new polynomial as . Then . Choose a tiny so that dominates higher power terms and counters to move closer to , contradiction!
+Assume WLOG that , and let . Let . Then when . Since is continuous on we have for some . If , then let Then and . Let be the smallest integer such that and There then exists a such that . If and , then so With small enough , the RHS parenthesis is positive and thus which contradicts that . Thus and .
+Definition: Gamma function
+On we define Theorem
+For every , In particular, .
+Proof:
+We get Furthermore, It follows that .
+]]></description><link>matematik/real-analysis/raw-notes/analytic-functions-and-special-functions.html</link><guid isPermaLink="false">Matematik/Real analysis/Raw notes/Analytic functions and special functions.md</guid><pubDate>Fri, 22 May 2026 11:32:36 GMT</pubDate></item><item><title><![CDATA[Series]]></title><description><![CDATA[Definition: Series
+Given a real sequence , its series is the formal sum Its :th partial sum is . If exists, we say that the series converges and that Theorem
+A series converges if and only if for every there exists such that for all .
+Proof:
+Follows directly from the series being convergent iff its partial sum sequence is convergent, iff it is Cauchy convergent.
+Corollary
+If converges, then .
+Examples Geometric series: if , otherwise it diverges. converges if , otherwise diverges. Definition: We define Euler's number Remark
+Euler's number exists since it is increasing and bounded by : Theorem
+Proof:
+We have for every . We also have Thus, fixing and bringing we get for every , meaning it is in fact .
+Theorem is irrational.
+Proof:
+Suppose . Then meaning But we also have and clearly the sum is not .
+Theorem: Root test
+Let be a series, and define . Then, If , then the series is convergent
+If , then the series is divergent Proof:
+If we can choose such that meaning there exists such that for every . Then meaning it is convergent. If instead we get a subsequence where meaning the terms do not go to zero, so the sum cannot be convergent.
+Theorem: Ratio test
+Let be a series. Then, If , the series converges.
+If for all for some , the series diverges. Proof: Choose some such that . Then there exists such that for every , meaning Same principle, but we get a diverging geometric series. Definition: Power series
+Given a sequence of complex numbers, its corresponding power series is the formal sum where the 's are called its coefficients.
+Theorem: Radius of convergence
+Let be a power series. Let and let . Then the series where converges if , and diverges if .
+Proof:
+Use the root test: we get which is if , and if .
+Theorem: Partial sums
+Let and be real sequences. Let , and let . Then, for all , Proof: Theorem: Leibniz
+Let be a nonnegative sequence where and . Then is convergent.
+Proof:
+Let be the :th partial sum. Then is increasing and is decreasing. The former is limited above by whereas the latter is limited below by . Thus both converge, and since they converge to the same limit, and thus the whole series converges.
+Definition: Absolute convergence
+A series is converges absolutely if converges.
+Theorem
+if converges absolutely, then it converges.
+Proof:
+Follows since so Cauchy convergence of the partial sums is implied.
+Theorem
+If and , and both converge absolutely, then converges absolutely, where .
+Proof:
+Let such that and . Then Thus is increasing and bounded, and thus converges.
+]]></description><link>matematik/real-analysis/raw-notes/series.html</link><guid isPermaLink="false">Matematik/Real analysis/Raw notes/Series.md</guid><pubDate>Thu, 21 May 2026 18:01:12 GMT</pubDate></item><item><title><![CDATA[Banach fix point theorem]]></title><description><![CDATA[Definition: Contraction
+Let be a metric space and . If there exists a such that for all , then is called a contraction.
+Theorem: Banach fix point
+If is a complete metric space and is a contraction on , then there exists exactly one such that Proof:
+Uniqueness is clear: if are such that and , then Take some and let . Then clearly when , so is a Cauchy sequence and thus converges to some . We know is less than any , meaning it must be .
+Theorem
+The equation has a unique solution in some interval around , given that is bounded and continuous on an open set , and Lipschitz continuous w.r.t. , i.e. Proof idea:
+Let in , and choose such that and . In we have the closed subset (w.r.t. the uniform norm) Define such that This is well-defined since and is a contraction since It follows by Banach's fix point theorem that has a unique fixed point, and clearly the fixed points of are precisely the solutions to the differential equation.
+]]></description><link>matematik/real-analysis/raw-notes/banach-fix-point-theorem.html</link><guid isPermaLink="false">Matematik/Real analysis/Raw notes/Banach fix point theorem.md</guid><pubDate>Thu, 21 May 2026 14:37:41 GMT</pubDate></item><item><title><![CDATA[Multivariable maps]]></title><description><![CDATA[Definition: Differentiability of A map where is differentiable at if there exists a linear map such that and we say in this case that Equivalently, such that when . We see immediately that differentiable in implies continuous in .Theorem
+Let where . Then is unique if it exists.
+Proof:
+Let and be linear maps such that and . By fixing any direction with and considering we get that must be the usual derivative, which is unique.
+Theorem
+Given , everywhere.
+Proof:
+We have Theorem: Chain rule
+If , where and if is differentiable in and is differentiable in , then Proof:
+Let , and . Then there are such that Given , set Notice then that With we then get and since as , the result follows.
+Definition: Partial derivative Theorem
+If is differentiable in , then is partially differentiable in w.r.t. every , and Proof:
+We have Theorem
+Let be convex and be differentiable. If there exists such that for all , then for all .
+Proof:
+Let be the line segment with and , and let on . By MVT there exists where Applying Cauchy Schwartz we get Corollary
+If everywhere, then is constant.
+Definition
+Let be open, . We say that if is differentiable in with continuous. Theorem
+Let be open, . Then is differentiable in with continuous if and only if all exist and are continuous in .
+Proof:
+: Clear. The case where suffices. Take and . There is then some ball with radius around where for all . With , let . Then Note that all segments from to lie in . The mean value theorem therefore gives 's such that We then get It follows that , and since all are continuous, so is .
+Note that is twice partially differentiable in , yet and . Thus orders of partial derivatives sometimes matter. But only when they are not continuous, as we will see now.Theorem
+Let and . Assume exist in every point in , and that is continuous in . Then exists and Proof:
+Take some and let be the rectangle . Let . Then for some by MVT. For we get for sufficiently small , meaning Fixing and letting we get and now letting we get ]]></description><link>matematik/real-analysis/raw-notes/multivariable-maps.html</link><guid isPermaLink="false">Matematik/Real analysis/Raw notes/Multivariable maps.md</guid><pubDate>Thu, 21 May 2026 14:35:25 GMT</pubDate></item><item><title><![CDATA[Linear algebra]]></title><description><![CDATA[Definition: Matrix norm
+Given , We see immediately that for all .Theorem
+If , then and is uniformly continuous.
+Proof:
+Given a normal basis we have so if we have and therefore Thus . Furthermore, we have so for any we can choose getting Theorem is a norm on .
+Proof: Positive definite is clear.
+We have meaning We have meaning . We can thus define the metric on .Theorem
+Proof:
+We have Theorem
+Let be the subset of invertible operators. Then, If and , then is open in and is continuous. Proof: is non-invertible iff there exists with and . Then Since , we can always choose such that implies , so is open. Furthermore, given we have meaning With triangle inequality we have , so We can restrict to be sufficiently close to such that , which gives which is made arbitrarily small when is. ]]></description><link>matematik/real-analysis/raw-notes/linear-algebra.html</link><guid isPermaLink="false">Matematik/Real analysis/Raw notes/Linear algebra.md</guid><pubDate>Thu, 21 May 2026 13:18:53 GMT</pubDate></item><item><title><![CDATA[More function sequences]]></title><description><![CDATA[Definition: Bounded function sequences where is pointwise bounded if is bounded, for every . is uniformly bounded if there exists an such that for every and .
+Definition: Equicontinuity
+A family of functions is equicontinuous if there for every exists a such that for all .
+We see immediately that if is equicontinuous, then every function in it is uniformly continuous.Theorem
+Let be pointwise bounded, where is countable. Then there exists a subsequence which is pointwise convergent.
+Proof:
+Let . Since is bounded, there exists a subsequence such that converges. Since is bounded, there exists a subsequence such that converges. Continue this indefinitely. Then converges pointwise.
+Theorem
+Let be compact, and converge uniformly on . Then is equicontinuous on .
+Proof:
+Let and let . We know that and all are continuous, meaning they are also uniformly continuous since is compact. This means there exists such that Since converges uniformly, there also exists such that We can thus take , since then the criterion clearly holds for , and for we get Theorem
+Let be compact. Then there exists a countable subset which is dense in .
+Proof:
+For every , take open -balls around each point in , and let be the finite set of midpoints of a finite subcover of this open cover. Then is countable, and for every and there is such that and thus for some , so is dense.
+Theorem
+Let be compact, , and let be pointwise bounded and equicontinuous on . Then is uniformly bounded on . has a uniformly convergent subsequence. Proof:
+Let be countable and dense in and let be pointwise convergent on . Let . By equicontinuity there exists such that Cover with finitely many -balls with midpoints . Each is bounded by some , meaning all on each -ball are bounded by , meaning all on are uniformly bounded by .
+For each there exists such that Let . Then, for all and there exists with and thus Relative compactness
+A subset is relatively compact if is compact.
+Corollary: Arzelà-Ascoli
+Let be a compact metric space and be a family of functions in . Then is relatively compact if and only if is uniformly bounded and equicontinuous.
+Proof:
+: Every sequence then has a uniformly convergent subsequence, and if we must have . Sequential compactness is equivalent to compactness in metric spaces, so is compact.
+: is then bounded in , meaning it is uniformly bounded. Now, let . Since is compact, let . Choose such that for every , Then, for any there exists with , so we get meaning is indeed equicontinuous.
+Theorem: Weierstrass approximation
+If is a continuous complex function on , then there exists a sequence of polynomials on such that uniformly on . If is real, may be taken real.
+Proof idea:
+We can WLOG assume and . Take where is chosen such that . We see that on any where . Now set where we take to be outside of . We get that which is a polynomial in , which is real if is. Now take and choose such that With we now get that where the first two terms can be made arbitrarily small since on , and the third term is at most .
+]]></description><link>matematik/real-analysis/raw-notes/more-function-sequences.html</link><guid isPermaLink="false">Matematik/Real analysis/Raw notes/More function sequences.md</guid><pubDate>Thu, 21 May 2026 12:29:51 GMT</pubDate></item><item><title><![CDATA[Function sequences]]></title><description><![CDATA[Definition: Convergence of functions
+Let be a sequence of complex valued functions on a set .
+If the sequence is convergent for every , we can define such that and we say that pointwise on .
+Definition: Uniform convergence of functions
+Let be a sequence of complex valued functions on a set .
+We say that converges uniformly on to a function if there for every exists an such that Clearly uniform convergence convergence.Definition: Series of functions
+Given complex valued functions on a set , we say that converges (uniformly) if the sequence where converges (uniformly).
+Theorem
+Let on . Then uniformly on for every there exists such that Proof:
+: Let and let such that . Then, for all we have : Let and let such that for all . Taking we get .
+Theorem
+If for every and , and converges, then converges uniformly.
+Proof:
+For every we get which by convergence of is less than any whenever for some .
+Theorem
+Let uniformly on , let be a limit point of and suppose Then converges and or in other words, Proof:
+Let . By uniform convergence there exists such that Taking we get , meaning is Cauchy convergent, meaning it converges to some . There exists such that and Take some . Then there exists such that Corollary
+If is a sequence of continuous maps and uniformly, then is continuous.
+Definition: Let be a metric space. is the space of complex valued, continuous, bounded maps on .
+Note that is a vector space.Definition: Supremum norm
+The supremum norm on is given by We can easily verify that the supremum norm on is a metric.Theorem in uniformly.
+Proof:
+We have in iff as , iff there for every exists such that which by definition is uniform convergence.
+Theorem along with the supremum norm is a complete metric space.
+Proof:
+Let be a Cauchy sequence in . By a previous theorem, being Cauchy is equivalent to it converging uniformly to some map . By a previous corollary, is continuous. For large we have meaning for every , and since is bounded so must be. Thus .
+Theorem
+Let on and uniformly. Then on and Proof:
+Let , and let such that . Since , take some partition such that . Then Corollary
+If on and on and this series converges uniformly, then Theorem
+Let be continuously differentiable on and let pointwise on , and assume the sequence converges uniformly on . Then is differentiable and Proof:
+Let . Since converges uniformly and each is continuous, is continuous. We have meaning from which it follows that .
+Theorem
+Let be differentiable on and for some . Assume converges uniformly on . Then converges uniformly on to some , and Proof left out
+]]></description><link>matematik/real-analysis/raw-notes/function-sequences.html</link><guid isPermaLink="false">Matematik/Real analysis/Raw notes/Function sequences.md</guid><pubDate>Thu, 21 May 2026 10:13:27 GMT</pubDate></item><item><title><![CDATA[Riemann-Stieltjes integral]]></title><description><![CDATA[Definition: Partition of , Riemann integral
+A partition of is a sequence of finitely many points We define . If is bounded on we define We also define the upper sums and the lower sums With these we define the upper integral and the lower integral If and exist and , then we say that is Riemann-integrable on , denoted , and define Definition: Riemann-Stieltjes
+Let be increasing on , and let be a partition of . Let . Let With these we define the upper integral and the lower integral If and exist and , then we say that is Riemann-Stieltjes-integrable with respect to on , denoted , and define Definition: Refinement
+A partition of is a refinement of another partition of if .
+If are partitions of , then is their common refinement.
+Theorem
+If , then Proof:
+Let and . Then, for each interval there are such that and . We then have and for every , meaning from which it follows that . The second inequality follows in the same way.
+Theorem
+Proof:
+Given two partitions , let . Then we have By fixing and taking the infimum over we get and now taking the supremum over the inequality follows.
+Theorem
+Let be bounded. Then for every there exists a partition of such that .
+Proof:
+Let .
+: Let . Let be a partition where and let be a partition where . By letting we get : Clear since .
+Theorem
+Let be continuous. Then .
+Proof:
+Since is compact, is uniformly continuous on . Take some . Then there exists a such that . Let such that and let be a partition of where . Then Theorem
+Let be bounded with finitely many discontinuities, and let be continuous wherever is discontinuous. Then .
+Proof:
+Idea: Take partition where discontinuities are covered with sufficiently small intervals to let the boundedness of bound their contribution sufficiently. Let uniform continuity everywhere else take care of the rest.
+Take some . Let and let be the set of discontinuities for . Cover with finitely many disjoint intervals such that and such that each point in is interior to some interval. Then is compact and is continuous on , thus uniformly continuous. Choose such that whenever for . Take a partition such that each and , and such that , and furthermore such that whenever is not some . We know that each and that if is not some . Thus Theorem
+Let on such that on , and let be continuous on and . Then .
+Proof:
+Take some . Since is uniformly continuous there is some with and whenever . There is some partition such that . Let and be as usual for and and be the corresponding bounds for . Distribute among sets and where if , otherwise . Then, if we have , and otherwise we have where . This means It follows that Theorem
+If on , then .
+Proof:
+We have and since composing with continuous functions preserves integrability, it follows that .
+Theorem
+Let on . Let on . Then is uniformly continuous on , and if is continuous in , then is differentiable in and .
+Proof:
+Let and take some . Since is bounded, let . We then know that meaning that if we have so by taking we get , so indeed is continuous. Now suppose is continuous in and take some . Then there exists a where whenever , meaning meaning Theorem
+Let on . If there exists such that on , then Proof:
+Take some partition . For each , by the mean value theorem we know there exists a where , meaning and since it follows that is trapped between all under- and upper sums, so it must in fact be equal to the integral.
+Theorem
+Suppose . Then and in this case, Proof:
+Let . Then there exists a partition where The mean value theorem gives where Whenever we then have Let . We then get This means and in the same way we get that Theorem
+Let be increasing and surjective, and . Then Proof left out
+]]></description><link>matematik/real-analysis/raw-notes/riemann-stieltjes-integral.html</link><guid isPermaLink="false">Matematik/Real analysis/Raw notes/Riemann-Stieltjes integral.md</guid><pubDate>Thu, 21 May 2026 09:50:58 GMT</pubDate></item><item><title><![CDATA[Continuity]]></title><description><![CDATA[Remark
+We take to be metric spaces with metric .
+Definition: Continuity
+Let and . We say that is continuous in a point if there for every exists a such that We say that is continuous on if it is continuous in every point in .
+Remark
+Note that if is a limit point of , then is continuous in if and only if Definition: Bounded map
+A map is bounded if there exists such that for every .
+Theorem
+Let be continuous and let be compact. Then is compact.
+Proof:
+Let be an open cover of . Then each is open, meaning is an open cover of . It thus has a finite subcover . But then must be a finite subcover of .
+Theorem
+If is continuous and bijective, then is continuous.
+Definition: Uniform continuity
+A map is uniformly continuous on if there for every exists a such that for all points .
+Theorem
+If is compact and is continuous, then is uniformly continuous.
+Proof:
+Take some . For every , let such that Let . Then the 's form an open cover, so there is a finite subcover . We can then choose Theorem
+Let and be continuous.
+If is connected, is connected.
+Proof:
+Suppose for separated sets . Let and . Then and . Also, is closed since is continuous, so . We know meaning . In the same way, . So and are separated, contradicting that is connected.
+Definition: Directed limit
+Let . For any , we say that if for every sequence in , is defined analogously.
+Definition: Kinds of discontinuities
+Let . If is not continuous in but and exist, we say that the discontinuity in is of the first kind, and otherwise the second kind.
+Definition: Monotonic function
+A map is monotonically increasing if for all . Monotonic decreasing is defined analogously.
+Theorem
+Let be monotonic. Then and exist for every .
+Proof:
+Assume WLOG that is increasing. We have that is bounded above by . Thus exists. Let be a sequence in such that . Then, for every there exists such that , meaning for every , since is increasing. Since there exists such that for every , thus meaning . Thus . In the same way, exists.
+Theorem
+Let be monotonic. Then the number of discontinuities of is countable.
+Proof:
+Assume WLOG that is increasing. Let be the set of discontinuities. Then, for any we have , so we can choose such that . For any distinct we must have , so we get a bijection from to a subset of .
+Definition: Limits at infinity
+The neighborhoods of are .
+The neighborhoods of are .
+The neighborhoods of are .
+Let and . Let . We then say that if there for every neighborhood of exists a neighborhood of such that and .
+]]></description><link>matematik/real-analysis/raw-notes/continuity.html</link><guid isPermaLink="false">Matematik/Real analysis/Raw notes/Continuity.md</guid><pubDate>Fri, 27 Mar 2026 10:15:48 GMT</pubDate></item><item><title><![CDATA[13]]></title><description><![CDATA[Formulera Lax ekvivalenssats och visa ett exempel på att stabilitet och konsistens medför konvergens för en numerisk metod som approximerar en partiell differentialekvation.Vi börjar med ett rättställt linjärt problem , och har approximationer . Vi inför begreppen
 Stabilitet: De approximerade lösningsoperatorerna är uniformt begränsade (begränsade av en och samma konstant), och lösningsoperatorn är begränsad.
 Konsistens: och när Konvergens: när .
 Lax ekvivalenssats säger då att stabilitet+konsistens är ekvivalent med konvergens.
@@ -55,93 +677,14 @@ Vi har vågekvationen . Vi får den kinetiska energin Detta ger där konstantter
 Begynnelsevärdesproblemet för vågekvationen är med begynnelsevillkor Ansätt Vi får då alltså som vi kan lösa ut och från: vilket ger och : Eftersom måste vi ha . Därmed är vilket är d'Alemberts lösningsformel.]]></description><link>matematik/partial-differential-equations/instuderingsfrågor/3.html</link><guid isPermaLink="false">Matematik/Partial differential equations/Instuderingsfrågor/3.md</guid><pubDate>Fri, 20 Feb 2026 10:06:23 GMT</pubDate></item><item><title><![CDATA[2]]></title><description><![CDATA[Formulera en explicit finit differensmetod för en värmeledningsekvation och bevisa ett relaterat stabilitetsvillkor
 Vi antar konstant värmekapacitet och löser på där medan är given.
 Välj steglängder och och sätt Vi approximerar med framåtdifferens och med centraldifferens: Sätt . Vi får då finita differensmetoden Stabilitet: Vi gör variabelseparation och ansätter . Vi får Därmed är och Detta är en diskret variant av , så vi ansätter cosinus- och sinuslösningar: för något . Randvillkoret ger , så vi kan välja och alltså . Randvillkoret ger för något , d.v.s Därmed är för alla . Med fås alltså Eftersom måste vi ha för alla för stabilitet. Det vill säga varierar mellan och , alltså måste vi ha vilket alltså är vårt stabilitetsvillkor.]]></description><link>matematik/partial-differential-equations/instuderingsfrågor/2.html</link><guid isPermaLink="false">Matematik/Partial differential equations/Instuderingsfrågor/2.md</guid><pubDate>Fri, 20 Feb 2026 09:16:57 GMT</pubDate></item><item><title><![CDATA[1]]></title><description><![CDATA[Härled värmeledningsekvationen
-Låt vara temperaturen och låt vara värmeenergin i ett visst område . Då får vi att där är den specifika värmekapaciteten och är densiteten. Ändringen i värmeenergin i måste motsvara värmeflödet genom dess yta, så där är värmekonduktiviteten. Divergenssatsen ger Detta gäller för alla , alltså måste vi ha likheten vilket är värmeledningsekvationen.]]></description><link>matematik/partial-differential-equations/instuderingsfrågor/1.html</link><guid isPermaLink="false">Matematik/Partial differential equations/Instuderingsfrågor/1.md</guid><pubDate>Fri, 20 Feb 2026 09:16:38 GMT</pubDate></item><item><title><![CDATA[Continuity]]></title><description><![CDATA[Remark
-We take to be metric spaces with metric .
-Definition: Continuity
-Let and . We say that is continuous in a point if there for every exists a such that We say that is continuous on if it is continuous in every point in .
-Remark
-Note that if is a limit point of , then is continuous in if and only if Definition: Bounded map
-A map is bounded if there exists such that for every .
-Theorem
-Let be continuous and let be compact. Then is compact.
-Proof:
-Let be an open cover of . Then each is open, meaning is an open cover of . It thus has a finite subcover . But then must be a finite subcover of .
-Theorem
-If is continuous and bijective, then is continuous.
-Definition: Uniform continuity
-A map is uniformly continuous on if there for every exists a such that for all points .
-Theorem
-If is compact and is continuous, then is uniformly continuous.
-Proof:
-Take some . For every , let such that Let . Then the 's form an open cover, so there is a finite subcover . We can then choose Theorem
-Let and be continuous.
-If is connected, is connected.
-Proof:
-Suppose for separated sets . Let and . Then and . Also, is closed since is continuous, so . We know meaning . In the same way, . So and are separated, contradicting that is connected.
-Definition: Directed limit
-Let . For any , we say that if for every sequence in , is defined analogously.
-Definition: Kinds of discontinuities
-Let . If is not continuous in but and exist, we say that the discontinuity in is of the first kind, and otherwise the second kind.
-Definition: Monotonic function
-A map is monotonically increasing if for all . Monotonic decreasing is defined analogously.
-Theorem
-Let be monotonic. Then and exist for every .
-Proof:
-Assume WLOG that is increasing. We have that is bounded above by . Thus exists. Let be a sequence in such that . Then, for every there exists such that , meaning for every , since is increasing. Since there exists such that for every , thus meaning . Thus . In the same way, exists.
-Theorem
-Let be monotonic. Then the number of discontinuities of is countable.
-Proof:
-Assume WLOG that is increasing. Let be the set of discontinuities. Then, for any we have , so we can choose such that . For any distinct we must have , so we get a bijection from to a subset of .
-Definition: Limits at infinity
-The neighborhoods of are .
-The neighborhoods of are .
-The neighborhoods of are .
-Let and . Let . We then say that if there for every neighborhood of exists a neighborhood of such that and .
-]]></description><link>matematik/real-analysis/raw-notes/continuity.html</link><guid isPermaLink="false">Matematik/Real analysis/Raw notes/Continuity.md</guid><pubDate>Fri, 27 Feb 2026 07:34:10 GMT</pubDate></item><item><title><![CDATA[Limits]]></title><description><![CDATA[Remark
+Låt vara temperaturen och låt vara värmeenergin i ett visst område . Då får vi att där är den specifika värmekapaciteten och är densiteten. Ändringen i värmeenergin i måste motsvara värmeflödet genom dess yta, så där är värmekonduktiviteten. Divergenssatsen ger Detta gäller för alla , alltså måste vi ha likheten vilket är värmeledningsekvationen.]]></description><link>matematik/partial-differential-equations/instuderingsfrågor/1.html</link><guid isPermaLink="false">Matematik/Partial differential equations/Instuderingsfrågor/1.md</guid><pubDate>Fri, 20 Feb 2026 09:16:38 GMT</pubDate></item><item><title><![CDATA[Limits]]></title><description><![CDATA[Remark
 We take to be metric spaces with metric .
 Definition: Limit
 Let , let , and let be a limit point of . Then we say that if there for every exists a such that Theorem
 Let , let , and let be a limit point of . Then if and only if for every sequence in such that and .
 Proof:
 : Take such a sequence . Let . Then there exists such that . Since all but finitely many of lie -close to , there exists such that : Suppose it is not true that . Then there exists an such that for every there exists some with and . Choose such an for every . Then but since for every .
-]]></description><link>matematik/real-analysis/raw-notes/limits.html</link><guid isPermaLink="false">Matematik/Real analysis/Raw notes/Limits.md</guid><pubDate>Thu, 26 Feb 2026 22:10:40 GMT</pubDate></item><item><title><![CDATA[Series]]></title><description><![CDATA[Definition: Series
-Given a real sequence , its series is the formal sum Its :th partial sum is . If exists, we say that the series converges and that Theorem
-A series converges if and only if for every there exists such that for all .
-Proof:
-Follows directly from the series being convergent iff its partial sum sequence is convergent, iff it is Cauchy convergent.
-Corollary
-If converges, then .
-Examples Geometric series: if , otherwise it diverges. converges if , otherwise diverges. Definition: We define Euler's number Remark
-Euler's number exists since it is increasing and bounded by : Theorem
-Proof:
-We have for every . We also have Thus, fixing with we have so bringing we get for every , meaning it is in fact .
-Theorem is irrational.
-Proof:
-Suppose . Then meaning But we also have and clearly the sum is not .
-Theorem: Root test
-Let be a series, and define . Then, If , then the series is convergent
-If , then the series is divergent Proof:
-If we can choose such that meaning there exists such that for every . Then meaning it is convergent. If instead we get a subsequence where meaning the terms do not go to zero, so the sum cannot be convergent.
-Theorem: Ratio test
-Let be a series. Then, If , the series converges.
-If for all for some , the series diverges. Proof: Choose some such that . Then there exists such that for every , meaning Same principle, but we get a diverging geometric series. Definition: Power series
-Given a sequence of complex numbers, its corresponding power series is the formal sum where the 's are called its coefficients.
-Theorem: Radius of convergence
-Let be a power series. Let and let . Then the series where converges if , and diverges if .
-Proof:
-Use the root test: we get which is if , and if .
-Theorem: Partial sums
-Let and be real sequences. Let , and let . Then, for all , Proof: Theorem: Leibniz
-Let be a nonnegative sequence where and . Then is convergent.
-Proof:
-Let be the :th partial sum. Then is increasing and is decreasing. The former is limited above by whereas the latter is limited below by . Thus both converge, and since they converge to the same limit, and thus the whole series converges.
-Definition: Absolute convergence
-A series is converges absolutely if converges.
-Theorem
-if converges absolutely, then it converges.
-Proof:
-Follows since so Cauchy convergence of the partial sums is implied.
-]]></description><link>matematik/real-analysis/raw-notes/series.html</link><guid isPermaLink="false">Matematik/Real analysis/Raw notes/Series.md</guid><pubDate>Thu, 26 Feb 2026 21:55:52 GMT</pubDate></item><item><title><![CDATA[Sequences]]></title><description><![CDATA[Remark
+]]></description><link>matematik/real-analysis/raw-notes/limits.html</link><guid isPermaLink="false">Matematik/Real analysis/Raw notes/Limits.md</guid><pubDate>Thu, 26 Feb 2026 22:10:40 GMT</pubDate></item><item><title><![CDATA[Sequences]]></title><description><![CDATA[Remark
 We take to be a metric space with metric .
 Definition: Sequence, convergence
 A sequence in is a map converges to a point if for every there exists an such that for every .
@@ -164,41 +707,7 @@ Let be a sequence of real numbers. We say that if there for every exists such th
 Definition: lim sup, lim inf
 Let be a sequence of real numbers. Let be the set of all such that some subsequence . Then if they exist, otherwise and , respectively.
 Remark
-A sequence converges to some if and only if ]]></description><link>matematik/real-analysis/raw-notes/sequences.html</link><guid isPermaLink="false">Matematik/Real analysis/Raw notes/Sequences.md</guid><pubDate>Thu, 26 Feb 2026 18:00:16 GMT</pubDate></item><item><title><![CDATA[Discrete mathematics]]></title><description><![CDATA[
-<a data-href="Sets" href="matematik/discrete-mathematics/sets.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Sets</a><a data-href="Sets" href="matematik/discrete-mathematics/sets.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Sets</a>
-<br><a data-href="The logical framework" href="matematik/discrete-mathematics/the-logical-framework.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">The logical framework</a><a data-href="The logical framework" href="matematik/discrete-mathematics/the-logical-framework.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">The logical framework</a> <br><a data-href="Natural numbers" href="matematik/discrete-mathematics/natural-numbers.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Natural numbers</a><a data-href="Natural numbers" href="matematik/discrete-mathematics/natural-numbers.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Natural numbers</a>
-<br><a data-href="Induction" href="matematik/discrete-mathematics/induction.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Induction</a><a data-href="Induction" href="matematik/discrete-mathematics/induction.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Induction</a>
-<br><a data-href="Matematik/Discrete mathematics/Minimality and maximality" href="matematik/discrete-mathematics/minimality-and-maximality.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Matematik/Discrete mathematics/Minimality and maximality</a><a data-href="Matematik/Discrete mathematics/Minimality and maximality" href="matematik/discrete-mathematics/minimality-and-maximality.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Matematik/Discrete mathematics/Minimality and maximality</a>
-<br><a data-href="Counting" href="matematik/discrete-mathematics/counting.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Counting</a><a data-href="Counting" href="matematik/discrete-mathematics/counting.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Counting</a>
-<br><a data-href="Infinite sets" href="matematik/discrete-mathematics/infinite-sets.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Infinite sets</a><a data-href="Infinite sets" href="matematik/discrete-mathematics/infinite-sets.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Infinite sets</a>
-<br><a data-href="Relations" href="matematik/discrete-mathematics/relations.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Relations</a><a data-href="Relations" href="matematik/discrete-mathematics/relations.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Relations</a> <br><a data-href="Integers" href="matematik/discrete-mathematics/integers.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Integers</a><a data-href="Integers" href="matematik/discrete-mathematics/integers.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Integers</a>
-<br><a data-href="Divisibility" href="matematik/discrete-mathematics/divisibility.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Divisibility</a><a data-href="Divisibility" href="matematik/discrete-mathematics/divisibility.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Divisibility</a>
-<br><a data-href="Representations of integers" href="matematik/discrete-mathematics/representations-of-integers.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Representations of integers</a><a data-href="Representations of integers" href="matematik/discrete-mathematics/representations-of-integers.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Representations of integers</a>
-<br><a data-href="Greatest common divisor" href="matematik/discrete-mathematics/greatest-common-divisor.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Greatest common divisor</a><a data-href="Greatest common divisor" href="matematik/discrete-mathematics/greatest-common-divisor.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Greatest common divisor</a>
-<br><a data-href="Prime numbers" href="matematik/discrete-mathematics/prime-numbers.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Prime numbers</a><a data-href="Prime numbers" href="matematik/discrete-mathematics/prime-numbers.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Prime numbers</a>
-<br><a data-href="Rational numbers" href="matematik/discrete-mathematics/rational-numbers.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Rational numbers</a><a data-href="Rational numbers" href="matematik/discrete-mathematics/rational-numbers.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Rational numbers</a> <br><a data-href="Combinatorics" href="matematik/discrete-mathematics/combinatorics.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Combinatorics</a><a data-href="Combinatorics" href="matematik/discrete-mathematics/combinatorics.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Combinatorics</a>
-<br><a data-href="Euler's function" href="matematik/discrete-mathematics/euler's-function.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Euler's function</a><a data-href="Euler's function" href="matematik/discrete-mathematics/euler's-function.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Euler's function</a>
-<br><a data-href="Words and selections" href="matematik/discrete-mathematics/words-and-selections.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Words and selections</a><a data-href="Words and selections" href="matematik/discrete-mathematics/words-and-selections.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Words and selections</a>
-<br><a data-href="Permutations" href="matematik/discrete-mathematics/permutations.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Permutations</a><a data-href="Permutations" href="matematik/discrete-mathematics/permutations.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Permutations</a>
-<br><a data-href="Unordered selections" href="matematik/discrete-mathematics/unordered-selections.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Unordered selections</a><a data-href="Unordered selections" href="matematik/discrete-mathematics/unordered-selections.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Unordered selections</a>
-<br><a data-href="The Sieve principle" href="matematik/discrete-mathematics/the-sieve-principle.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">The Sieve principle</a><a data-href="The Sieve principle" href="matematik/discrete-mathematics/the-sieve-principle.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">The Sieve principle</a>
-<br><a data-href="Möbius function" href="matematik/discrete-mathematics/möbius-function.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Möbius function</a><a data-href="Möbius function" href="matematik/discrete-mathematics/möbius-function.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Möbius function</a> <br><a data-href="Partitions" href="matematik/discrete-mathematics/partitions.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Partitions</a><a data-href="Partitions" href="matematik/discrete-mathematics/partitions.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Partitions</a>
-<br><a data-href="Multinomial numbers" href="matematik/discrete-mathematics/multinomial-numbers.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Multinomial numbers</a><a data-href="Multinomial numbers" href="matematik/discrete-mathematics/multinomial-numbers.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Multinomial numbers</a>
-<br><a data-href="Partitions of integers" href="matematik/discrete-mathematics/partitions-of-integers.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Partitions of integers</a><a data-href="Partitions of integers" href="matematik/discrete-mathematics/partitions-of-integers.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Partitions of integers</a>
-<br><a data-href="Classification of permutations" href="matematik/discrete-mathematics/classification-of-permutations.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Classification of permutations</a><a data-href="Classification of permutations" href="matematik/discrete-mathematics/classification-of-permutations.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Classification of permutations</a> <br><a data-href="Congruence" href="matematik/discrete-mathematics/congruence.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Congruence</a><a data-href="Congruence" href="matematik/discrete-mathematics/congruence.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Congruence</a>
-<br><a data-href="Latin squares" href="matematik/discrete-mathematics/latin-squares.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Latin squares</a><a data-href="Latin squares" href="matematik/discrete-mathematics/latin-squares.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Latin squares</a>
-<br><a data-href="Chinese Remainder Theorem" href="matematik/discrete-mathematics/chinese-remainder-theorem.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Chinese Remainder Theorem</a><a data-href="Chinese Remainder Theorem" href="matematik/discrete-mathematics/chinese-remainder-theorem.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Chinese Remainder Theorem</a>
-<br><a data-href="Error correcting codes" href="matematik/discrete-mathematics/error-correcting-codes.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Error correcting codes</a><a data-href="Error correcting codes" href="matematik/discrete-mathematics/error-correcting-codes.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Error correcting codes</a> <br><a data-href="Graphs" href="matematik/discrete-mathematics/graphs.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Graphs</a><a data-href="Graphs" href="matematik/discrete-mathematics/graphs.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Graphs</a>
-<br><a data-href="Paths and cycles" href="matematik/discrete-mathematics/paths-and-cycles.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Paths and cycles</a><a data-href="Paths and cycles" href="matematik/discrete-mathematics/paths-and-cycles.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Paths and cycles</a>
-<br><a data-href="Trees" href="matematik/discrete-mathematics/trees.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Trees</a><a data-href="Trees" href="matematik/discrete-mathematics/trees.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Trees</a>
-<br><a data-href="Graph colouring" href="matematik/discrete-mathematics/graph-colouring.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Graph colouring</a><a data-href="Graph colouring" href="matematik/discrete-mathematics/graph-colouring.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Graph colouring</a>
-<br><a data-href="Bipartite graphs" href="matematik/discrete-mathematics/bipartite-graphs.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Bipartite graphs</a><a data-href="Bipartite graphs" href="matematik/discrete-mathematics/bipartite-graphs.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Bipartite graphs</a>
-<br><a data-href="Edge colouring" href="matematik/discrete-mathematics/edge-colouring.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Edge colouring</a><a data-href="Edge colouring" href="matematik/discrete-mathematics/edge-colouring.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Edge colouring</a>
-<br><a data-href="Latin rectangles" href="matematik/discrete-mathematics/latin-rectangles.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Latin rectangles</a><a data-href="Latin rectangles" href="matematik/discrete-mathematics/latin-rectangles.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Latin rectangles</a>
-<br><a data-href="Matchings" href="matematik/discrete-mathematics/matchings.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Matchings</a><a data-href="Matchings" href="matematik/discrete-mathematics/matchings.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Matchings</a>
-<br><a data-href="Directed graphs" href="matematik/discrete-mathematics/directed-graphs.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Directed graphs</a><a data-href="Directed graphs" href="matematik/discrete-mathematics/directed-graphs.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Directed graphs</a>
-<br><a data-href="Networks and flows" href="matematik/discrete-mathematics/networks-and-flows.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Networks and flows</a><a data-href="Networks and flows" href="matematik/discrete-mathematics/networks-and-flows.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Networks and flows</a>
-]]></description><link>matematik/discrete-mathematics.html</link><guid isPermaLink="false">Matematik/Discrete mathematics.md</guid><pubDate>Wed, 11 Feb 2026 13:19:22 GMT</pubDate></item><item><title><![CDATA[Lagrange relaxation]]></title><description><![CDATA[With <a data-tooltip-position="top" aria-label="Interior and boundary" data-href="Interior and boundary" href="matematik/optimization/alternative/interior-and-boundary.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">this previous discussion</a><a data-tooltip-position="top" aria-label="Interior and boundary" data-href="Interior and boundary" href="matematik/optimization/alternative/interior-and-boundary.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">this previous discussion</a> in mind, we need general approaches to finding local minima on the boundary of the feasible region. As mentioned in the discussion, interior minima are generally much easier to find than those on the boundary of . Naturally, we consider if we can simply make larger, making the boundary points interior. Let's indeed suppose that is defined on some larger space .Naively we might now simply find the local minima in . The issue is of course that for points on the boundary of , the points in near with lower cost might all be outside of . This invalidates as a local minimum in , but it might still be one in , which is what we really seek.To counter this, we might consider also modifying . In particular, if we modify in such a way that being outside of increases cost, we might be able to make sure that a local minimum on the boundary of stays locally minimal when expanding into ; the points outside that would previously invalidate as a local minimum in are now punished for being outside , making superior.This is the idea behind Lagrange relaxation. Here, we consider to be some set constrained with inequality and/or equality constraints, and we see the expansion of as the removal ("relaxation") of these constraints. Instead, we make the constraints contribute to the cost in the way described earlier.Setup
+A sequence converges to some if and only if ]]></description><link>matematik/real-analysis/raw-notes/sequences.html</link><guid isPermaLink="false">Matematik/Real analysis/Raw notes/Sequences.md</guid><pubDate>Thu, 26 Feb 2026 18:00:16 GMT</pubDate></item><item><title><![CDATA[Lagrange relaxation]]></title><description><![CDATA[With <a data-tooltip-position="top" aria-label="Interior and boundary" data-href="Interior and boundary" href="matematik/optimization/alternative/interior-and-boundary.html" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">this previous discussion</a><a data-tooltip-position="top" aria-label="Interior and boundary" data-href="Interior and boundary" href="matematik/optimization/alternative/interior-and-boundary.html" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">this previous discussion</a> in mind, we need general approaches to finding local minima on the boundary of the feasible region. As mentioned in the discussion, interior minima are generally much easier to find than those on the boundary of . Naturally, we consider if we can simply make larger, making the boundary points interior. Let's indeed suppose that is defined on some larger space .Naively we might now simply find the local minima in . The issue is of course that for points on the boundary of , the points in near with lower cost might all be outside of . This invalidates as a local minimum in , but it might still be one in , which is what we really seek.To counter this, we might consider also modifying . In particular, if we modify in such a way that being outside of increases cost, we might be able to make sure that a local minimum on the boundary of stays locally minimal when expanding into ; the points outside that would previously invalidate as a local minimum in are now punished for being outside , making superior.This is the idea behind Lagrange relaxation. Here, we consider to be some set constrained with inequality and/or equality constraints, and we see the expansion of as the removal ("relaxation") of these constraints. Instead, we make the constraints contribute to the cost in the way described earlier.Setup
 Here, we consider an optimization problem of the form where and .
 The idea now is to remove these constraints and instead let them contribute to the cost function.Definition: Relaxed Lagrange problem
 Given a and with , the corresponding relaxed Lagrange problem with respect to the explicit contraints of is The elements of and of are called Lagrange multipliers.
@@ -664,31 +1173,7 @@ Lemma
 Let be a field and be a simple algebraic field extension with minimal polynomial . Also, let be a field homomorphism.
 a) If is a field homomorphism with , then b) For every root with , there is a unique field homomorphism with and .
 Hence Proof:
-a) b) Uniqueness: . ]]></description><link>matematik/groups-and-rings/lecture-notes/f13.html</link><guid isPermaLink="false">Matematik/Groups and rings/Lecture notes/F13.md</guid><pubDate>Tue, 13 May 2025 14:46:47 GMT</pubDate></item><item><title><![CDATA[Finite Fields]]></title><description><![CDATA[Theorem
-Let be a finite field. Then
-a) . contains as its prime subfield.
-b) , where .
-c) is a splitting field of over . In fact, its elements are precisely the different zeroes of .
-Proof:
-a) Since is finite, so is its prime subfield . for some prime , and .
-b) Since is finite, . Since is a vector space over with dimension , it has elements.
-c) The unit group is of order , and by Fermat, for every , meaning for every . Zero also clearly satisfies this. Now let . Since cannot have more than roots, the elements of are in fact all roots of , and the roots must be pairwise distinct.
-In practice, we construct by finding an irreducible of degree , and let Theoerm: Construction of finite fields
-Let , prime, and .
-a) There is a field with .
-b) is unique up to -isomorphisms.
-Definition
-Let be a field.
-a) is a multiple zero of b) The derivation map on is Notice that is a linear map but not a ring homomorphism.Theorem
-Let be a field, and , and such that . Then is a multiple root of if and only if .
-Proof:
-If , then . Then, for some maximal , for some such that . Then If is a multiple root, then , meaning is a root of . If is not a multiple root, then and so .
-Proof of <a data-tooltip-position="top" aria-label="^80585f" data-href="#^80585f" href="#^80585f" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Theorem</a><a data-tooltip-position="top" aria-label="^80585f" data-href="#^80585f" href="#^80585f" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Theorem</a>
-a) Let be an algebraic closure of , and . Taking derivatives on yields . Hence has no multiple roots in . Hence has distinct roots in . Hence define Now check that is indeed a field: let , i.e. and . Then
-1. The last equality is true because if is even then meaning is the same as .
-2. .
-b) Due to uniqueness of splitting fields.
-]]></description><link>matematik/groups-and-rings/lecture-notes/finite-fields.html</link><guid isPermaLink="false">Matematik/Groups and rings/Lecture notes/Finite Fields.md</guid><pubDate>Mon, 12 May 2025 14:00:09 GMT</pubDate></item><item><title><![CDATA[Field Extensions]]></title><description><![CDATA[Theorem
+a) b) Uniqueness: . ]]></description><link>matematik/groups-and-rings/lecture-notes/f13.html</link><guid isPermaLink="false">Matematik/Groups and rings/Lecture notes/F13.md</guid><pubDate>Tue, 13 May 2025 14:46:47 GMT</pubDate></item><item><title><![CDATA[Field Extensions]]></title><description><![CDATA[Theorem
 Let be an integral domain.
 a) There is a unique ring homomorphism .
 b) where is either or prime.
@@ -1091,35 +1576,7 @@ Let be a network. The maximum value of a flow from to is equal to the minimum ca
 Proof:<br>
 Let be a flow in , and let be its residual graph. If there is an augmenting path in , introduce a flow of precisely the minimum capacity along the augmenting path. Repeat this process until there is no augmenting path.
 We are thus left with a flow in such that there is no augmenting path. Let be the vertices reachable by directed paths from in (such paths are sometimes called incomplete augmenting paths), and be the rest of the vertices. Then, for any and where we know since if there would be an edge in making reachable from , contradicting that . Hence Furthermore, for any and where we know since if there would be an edge in making reachable from , contradicting that . Hence By <a data-tooltip-position="top" aria-label="^2c5455" data-href="#^2c5455" href="#^2c5455" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Theorem</a><a data-tooltip-position="top" aria-label="^2c5455" data-href="#^2c5455" href="#^2c5455" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Theorem</a>, this flow is maximal.
-]]></description><link>matematik/discrete-mathematics/networks-and-flows.html</link><guid isPermaLink="false">Matematik/Discrete mathematics/Networks and flows.md</guid><pubDate>Tue, 11 Mar 2025 13:31:46 GMT</pubDate></item><item><title><![CDATA[Classification of permutations]]></title><description><![CDATA[<a href=".?query=tag:matematik-discmath" class="tag is-unresolved" target="_self" rel="noopener nofollow" data-href="#matematik-discmath">#matematik-discmath</a> <br>Definition: Type
-Let . The type of is the partition of corresponding to the sizes of the <a data-tooltip-position="top" aria-label="Permutations > ^2310b0" data-href="Permutations#^2310b0" href="matematik/discrete-mathematics/permutations.html#^2310b0" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Cycles</a><a data-tooltip-position="top" aria-label="Permutations > ^2310b0" data-href="Permutations#^2310b0" href="matematik/discrete-mathematics/permutations.html#^2310b0" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Cycles</a> of .
-Definition: Conjugate permutations
-Let . If there exists a permutation such that we say that and are conjugate.
-Theorem
-Let . Then and are conjugate if and only if they have the same type.
-Proof:
-: Let such that . We see that , meaning any -cycle of has a corresponding -cycle of which is just the image of on the cycle.
-: We want to construct a such that . For each subset on which is a -cycle there is a corresponding on which is a -cycle. Let and . Then define for every . We then get that We see then that on is a bijection to , so when this is done for every and corresponding , we get a bijection which satisfies .
-Definition: Transposition
-A transposition is a permutation which only interchanges two elements, meaning it has only one -cycle and the rest -cycles.
-We quickly see that any cycle can be written as a composition of transpositions, for example, . Since any permutation is the composition of cycles, any permutation is the composition of transpositions.Notation
-For any we denote the number of cycles of by .
-Lemma
-For any and transposition , is either or .
-Proof:
-We have two cases: either transposes elements in a single cycle of , or elements in different cycles of . In the first case, suppose we have a transposition of and , meaning we have since and , meaning . In the second case, suppose we have a transposition of and , meaning we have since and , meaning .
-Theorem
-Let be the composition of transpositions and also the composition of compositions. Then and have the same parity.
-Proof:<br>
-Follows from <a data-tooltip-position="top" aria-label="^368ef8" data-href="#^368ef8" href="#^368ef8" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Lemma</a><a data-tooltip-position="top" aria-label="^368ef8" data-href="#^368ef8" href="#^368ef8" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Lemma</a> since adding or removing from the total number of cycles must be done an even amount of times when going from the first composition of transpositions to the second, for the total number of cycles to be unchanged.
-Definition: Even permutation, odd permutation
-A permutation is even if it is the composition of an even number of transpositions, otherwise odd.
-The sign of a permutation , denoted , is if it is odd, otherwise .
-We notice that if can be written as transpositions and can be written as transpositions, then .Theorem
-For any integer exactly half of the permutations in are even and exactly half of them are odd.
-Proof:
-Let be all unique even permutations of . Then take any transposition . We see that are all odd, and that if , then , so they are all unique. Now for any odd we know is even, meaning for some , meaning , but so meaning every odd permutation is among .
-]]></description><link>matematik/discrete-mathematics/classification-of-permutations.html</link><guid isPermaLink="false">Matematik/Discrete mathematics/Classification of permutations.md</guid><pubDate>Mon, 10 Mar 2025 14:35:58 GMT</pubDate></item><item><title><![CDATA[Combinatorics]]></title><description><![CDATA[<a href=".?query=tag:matematik-discmath" class="tag is-unresolved" target="_self" rel="noopener nofollow" data-href="#matematik-discmath">#matematik-discmath</a> <br>Take two finite sets and consider a subset of the <a data-tooltip-position="top" aria-label="Sets > ^7919a5" data-href="Sets#^7919a5" href="matematik/discrete-mathematics/sets.html#^7919a5" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Set of all pairs</a><a data-tooltip-position="top" aria-label="Sets > ^7919a5" data-href="Sets#^7919a5" href="matematik/discrete-mathematics/sets.html#^7919a5" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Set of all pairs</a> of elements from and . Now say we want to count the elements in . For each we can define and then get Likewise, we can define and then get Theorem: The multiplication principle
+]]></description><link>matematik/discrete-mathematics/networks-and-flows.html</link><guid isPermaLink="false">Matematik/Discrete mathematics/Networks and flows.md</guid><pubDate>Tue, 11 Mar 2025 13:31:46 GMT</pubDate></item><item><title><![CDATA[Combinatorics]]></title><description><![CDATA[<a href=".?query=tag:matematik-discmath" class="tag is-unresolved" target="_self" rel="noopener nofollow" data-href="#matematik-discmath">#matematik-discmath</a> <br>Take two finite sets and consider a subset of the <a data-tooltip-position="top" aria-label="Sets > ^7919a5" data-href="Sets#^7919a5" href="matematik/discrete-mathematics/sets.html#^7919a5" class="original-internal-link" target="_self" rel="noopener nofollow" style="display: none;">Set of all pairs</a><a data-tooltip-position="top" aria-label="Sets > ^7919a5" data-href="Sets#^7919a5" href="matematik/discrete-mathematics/sets.html#^7919a5" class="internal-link mathLink-internal-link" target="_self" rel="noopener nofollow">Set of all pairs</a> of elements from and . Now say we want to count the elements in . For each we can define and then get Likewise, we can define and then get Theorem: The multiplication principle
 Let be finite nonempty sets and be nonempty. Then with and . Also, if for every and for every , then .
 Furthermore, .
 Proof:<br>
