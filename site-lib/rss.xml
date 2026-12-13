@@ -1,4 +1,4 @@
-<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Anteckningar]]></title><description><![CDATA[Obsidian digital garden]]></description><link>http://github.com/dylang/node-rss</link><image><url>site-lib/media/favicon.png</url><title>Anteckningar</title><link/></image><generator>Webpage HTML Export plugin for Obsidian</generator><lastBuildDate>Sat, 12 Dec 2026 21:59:37 GMT</lastBuildDate><atom:link href="site-lib/rss.xml" rel="self" type="application/rss+xml"/><pubDate>Sat, 12 Dec 2026 21:57:24 GMT</pubDate><ttl>60</ttl><dc:creator/><item><title><![CDATA[Theory summary]]></title><description><![CDATA[Theorem
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Anteckningar]]></title><description><![CDATA[Obsidian digital garden]]></description><link>http://github.com/dylang/node-rss</link><image><url>site-lib/media/favicon.png</url><title>Anteckningar</title><link/></image><generator>Webpage HTML Export plugin for Obsidian</generator><lastBuildDate>Sun, 13 Dec 2026 16:03:03 GMT</lastBuildDate><atom:link href="site-lib/rss.xml" rel="self" type="application/rss+xml"/><pubDate>Sun, 13 Dec 2026 16:02:59 GMT</pubDate><ttl>60</ttl><dc:creator/><item><title><![CDATA[Theory summary]]></title><description><![CDATA[Theorem
 A continuous bijection is a homeomorphism it is open it is closed.
 Theorem
 A collection of subsets is a basis for some topology on iff and given and there is with .
@@ -117,10 +117,11 @@ Theorem
 The fundamental group of any manifold is countable.
 Theorem
 Let be a path and any point in the fiber of over . Then there exists a unique lift of such that , and all other lifts differ from by addition of an integer constant.
-Definition: Winding number
+Proof idea: Existence and uniqueness follows immediately from unique path lifting in the general case. By the quotient , a different lift must start at an integer constant added to , and we see that the lift works; by uniqueness it is the only one. Definition: Winding number
 Let be a loop and be any lift. The winding number of is .
 Theorem
 Two loops in based at the same point are path-homotopic iff they have the same winding number.
+Proof idea: Given paths with , let where is the universal covering. Take the unique liftings of and starting at . The monodromy theorem gives that , which in is equivalent to and having the same endpoint, that is, or equivalently, .
 Theorem: Seifert-Van Kampen
 Let cover , with , , and path connected. Let and define by where are the inclusions of into and . Then where is the normal closure of .
 Definition: Nondegenerate base point
@@ -136,6 +137,7 @@ Theorem
 The fundamental group of a finite connected graph based at a vertex is the free group on the path classes formed by choosing a spanning tree which is simply connected, and then for all edges from to outside the spanning tree, form a loop by walking from to inside , traverse , then walk back from to inside .
 Theorem
 If a disk (a closed -cell) is attached to a space along an attaching map to form a new space , then the fundamental group of is formed by adding the relation that walking around in does nothing.
+Proof idea: Apply Seifert Van Kampen by taking to be the original space along with part of the disk but not including its center, and to be some center part of the disk. Then is just and is simply connected, and the overlap will be the circle corresponding to walking around .
 Remark
 If an -ball (closed -cell) for is attached to a space, then nothing happens because it must be attached to a simply connected part since its boundary is simply connected.
 Theorem
@@ -145,7 +147,10 @@ A covering map is a continuous surjective map where is connected and locally pat
 Theorem Every covering map is a local homeomorphism, open, and a quotient map.
 Injective covering map homeomorphism.
 Finite products of covering maps are covering maps.
-Restrictions of covering maps to a saturated, connected, open subset is a covering map onto its image. Theorem
+Restrictions of covering maps to a saturated, connected, open subset is a covering map onto its image. Proof ideas:
+(1) If is open, then given some , take to be an evenly covered nbd of . Let be the sheet of containing . Then is open and is a homeomorphism, so is a neighbourhood of contained in .
+(4) With , any has an evenly covered nbd . By (1), is open, so is open and thus is too, meaning is evenly covered. Since is saturated, meaning , so is also evenly covered w.r.t. the restriction .
+Theorem
 For any covering map , the cardinality of the fibers are the same for all fibers.
 Proof idea: Given an evenly covered open set , the cardinalities of the fibers inside are clearly the same. Thus the set of points in whose fiber-cardinalities are the same as is open. The different fiber-cardinalities thus form an open partition of , but is connected since is, so there can only be one.
 Theorem: Unique lifting property
@@ -154,16 +159,19 @@ Proof idea: Consider the set where and the set . Let and let be an open evenly c
 If , then meaning , so ; thus , and we conclude that is open. Similarly, if , then meaning , so ; thus , and we conclude that is open. It follows that is clopen, but is assumed to be connected, so if contains a point then .
 Theorem: Homotopy lifting property
 Let be a covering map, and let be a locally connected space. Suppose are continuous and that is a homotopy from to , and suppose is a lift of . Then there exists a unique lift of to a homotopy satisfying . Furthermore, if is stationary on some subset , then so is .
-Proof idea: Fix a . Then restricts to a path from to . For each , choose an evenly covered nbd of . By compactness of , select finitely many such that cover . Inside each , the corresponding path in is forced, and since they overlap and are finite, we get a full, forced lift of to . These make up . Uniqueness and stationarity follow from the unique lifting property.
+Proof idea: Fix a . Then restricts to a path from to . For each , choose an evenly covered nbd of . By compactness of , select finitely many such that cover (more specifically, pick them in "order" by e.g. choosing a Lebesgue number or selecting connected components). Inside each , the corresponding path in is forced, and since they overlap and are finite, we get a full, forced lift of to . These make up . Uniqueness and stationarity follow from the unique lifting property.
 Corollary: Path lifting property
 Let be a covering map. Suppose is any path, and is any point in the fiber of over . Then there exists a unique lift of such that .
 Theorem: Monodromy theorem
-Let be a covering map. Suppose and are paths in with the same initial point and same terminal point, and are their lifts with the same initial point . Then Proof idea: If then just project the homotopy down. If instead , then use the homotopy lifting property to get a homotopy in starting at . To see that this is a path homotopy, consider the path traced by an endpoint; it is stationary in so by the unique lifting property, it corresponds to the stationary path in . Similarly, unique lifting gives that it ends at .
+Let be a covering map. Suppose and are paths in with the same initial point and same terminal point, and are their lifts with the same initial point . Then
+3. 4. Proof idea: If then just project the homotopy down. If instead , then use the homotopy lifting property to get a homotopy in starting at . To see that this is a path homotopy, consider the path traced by an endpoint; it is stationary in so by the unique lifting property, it corresponds to the stationary path in . Similarly, unique lifting gives that it ends at .
 Theorem: Injectivity theorem
 Let be a covering map. For any point , the induced homomorphism is injective.
 Proof idea: Follows from applying the monodromy theorem to the constant path and a path in the kernel of .
 Theorem: Lifting criterion
 Let be a covering map, let be connected and locally path-connected, and let be continuous. Given and such that , the map has a unique lift such that if and only if the subgroup is contained in .
+Proof idea: : Any loop in is mapped to a loop in , which if not contained in lifts to a path that is not a loop in , making it impossible to lift to since a loop must always be lifted to a loop. Alternatively, immediately follows from functoriality applied to ; we get which when applied to gives the result.
+: For any , choose a path from to (possible since is path connected), project the path into and lift into the unique path in starting at , and define to be the endpoint of this path.
 Corollary: Lifting maps from simply connected
 If is a covering map and is simply connected and locally path-connected, then every continuous map has a lift to . Given any , the lift can be chosen to take to any point in the fiber over .
 Corollary: Lifting maps to simply connected
@@ -171,43 +179,51 @@ Let be a covering map where is simply connected, and let be connected and locall
 Definition: Covering homomorphism
 Let and be coverings. A covering homomorphism from to is a continuous map such that . If is a homeomorphism, it is called a covering isomorphism, deck transformation or covering transformation. Two coverings are isomorphic if there is a covering isomorphism between them.
 Theorem
-Let and be coverings.
-3. Two covering homomorphisms from to that agree at some point of are equal.
-4. Every covering homomorphism is itself a covering map.
-Theorem
-Let and be coverings.
-5. Given and such that , there exists a (necessarily unique) covering isomorphism from to taking to if and only if .
-6. The coverings and are isomorphic if and only if for some , the conjugacy classes of the subgroups of induced by and are the same. If this is the case, these conjugacy classes are the same for every .
-Theorem Let be a covering with simply connected. If is any covering, then there exists a covering map such that .
-Any two simply connected coverings of the same space are isomorphic. Theorem
+Let and be coverings. Two covering homomorphisms from to that agree at some point of are equal.
+Every covering homomorphism is itself a covering map. Theorem
+Let and be coverings. Given and such that , there exists a (necessarily unique) covering isomorphism from to taking to if and only if .
+The coverings and are isomorphic if and only if for some , the conjugacy classes of the subgroups of induced by and are the same. If this is the case, these conjugacy classes are the same for every . Proof idea: Apply the lifting criterion in both directions; we obtain unique lifts and with and , so we get that is a lift from to itself fixing , which also is, so by uniqueness we must have , and symmetrically .
+Follows from (1) and the fact that a change of basepoint induces a conjugation of the subgroup. Theorem Let be a covering with simply connected. If is any covering, then there exists a covering map such that .
+Any two simply connected coverings of the same space are isomorphic. Proof ideas: By the lifting criterion there is a lift since is trivial. Then show that is a covering map by manually showing surjectivity and finding evenly covered neighbourhoods.
+Follows immediately from the previous theorem since both induced subgroups (and conjugacy classes) are trivial. Theorem
 Every connected and locally path connected, semilocally simply connected space has a universal covering space.
+Proof idea: Take the space of path-homotopy classes of paths in starting at , where we create a topology by forming the following basis: for all points , all open, path-connected, relatively simply connected nbds of and all paths from to , declare the set to be open. Then take to be and verify that this is a covering map and that is simply connected.
 Theorem
 Let be a covering map. If two automorphisms of agree at a single point, then they are identical.
-The group acts freely on by homeomorphisms. Definintion: Normal covering
+The group acts freely on by homeomorphisms. Proof ideas: The two automorphisms are then lifts from to itself, so by unique lifting, they are identical.
+The group definitionally acts by homeomorphisms, and the action is free since by (1), if an automorphism fixes any element then it is equal to the identity. Definition: Normal covering
 A covering is called normal if the induced subgroup is a normal subgroup of , for some .
 Theorem
-If is a normal covering, then for any and , This automorphism is induced by the map where , where uses the monodromy action.
+If is a normal covering, then for any and , This automorphism is induced by the map where is the unique covering automorphism sending (using the monodromy action).
+Proof idea: Define by where and verify well-definedness, homomorphism, surjectivity and that the kernel is , from which the statement follows. Use heavily the fact that two automorphisms that agree at a point are identical.
+Intuition: just think of and ; to replicate the action of on , acts on by sending a point to the endpoint of the corresponding lift. If it was instead, then this action would have kernel .
 Corollary
-If is a covering map and is simply connected, then by the isomorphism where , using the monodromy action.
+If is a covering map and is simply connected, then by the isomorphism where (using the monodromy action).
 Theorem
 For any covering map , the action of on is a covering space action.
+Proof idea: Given , choose an evenly covered nbd of , and let be the corresponding sheet containing . For any , if there is an , then since and is injective on , we get the last step using that automorphisms agreeing at some point are identical.
 Definition: Effective/faithful action
 An action is effective or faithful if no two elements act exactly the same, or equivalently, if .
 Definition: Monodromy action
 Let be a covering map, and . There is a transitive right action of on the fiber called the monodromy action, given by for and .
 Theorem: Covering space quotient theorem
 Let be a connected, locally path-connected space, and let a group act effectively on by homeomorphisms. Then the quotient map is a covering map if and only if the action is a covering space action. In this case, is a normal covering map, and , considered as a group of homeomorphisms of .
-Corollary
+Proof idea:
+: By the previous theorem it is sufficient to check that when is viewed as a group of automorphisms, but this is clear since we are mapping into ; for any , i.e. .
+: Given , take an open nbd of s.t. for all nontrivial . Then meaning which is then a union of disjoint sets. is clearly continuous on each part, and is open since all quotient maps to group quotients are. It is easy to verify that it is bijective, so it is a continuous open bijection i.e. a homeomorphism on each part.
+To show , we already have , so for the other direction, given some and any we have meaning and lie in the same -orbit, i.e. for some . Thus agrees with the automorphism corresponding to at a point, meaning they are equal. acts transitively on every fiber , and thus since conjugation amounts to changing basepoint , we get that there is a group element with meaning Corollary
 If is simply connected and is a covering space action, then .
 Theorem
 Let be a discrete subgroup of a connected and locally path-connected topological group . Then the action of on by right translations is a covering space action, so the quotient map is a normal covering map.
+Proof idea: Since is discrete, there is an open neighbourhood of such that . Since is a topological group, the map is continuous. Thus is open in meaning it contains some for neighbourhoods of . Let . Then . This means that for , if there exists some then for some meaning , but since , meaning we must have . Thus is a neighbourhood such that for .
 Corollary
 Let be connected and locally path-connected topological groups, and let be a surjective group homomorphism with discrete kernel. If is an open or closed map, then it is a normal covering map.
 Theorem: Classification of coverings
 Let be a space that has a universal covering space, and let be any base point. Then there is a one-to-one correspondence between isomorphism classes of coverings of and conjugacy classes of subgroups of . The correspondence associates each covering with the conjugacy class of its induced subgroup.
+Proof idea: Uniqueness has already been shown. For existence, take some subgroup . Let be a universal cover and let with . We know that , so let be the subgroup corresponding to . We know that the action of on is a covering space action, meaning the action by is too; construct with quotient map . is constant on -orbits, so it descends to a map . Show manually that this is a covering map, and then show using the definition of the isomorphism (through the monodromy action) that .
 Corollary
 Let be a universal covering, and any base point. Given a subgroup , let be the corresponding subgroup of . Then descends to a continuous map which is a covering map whose induced subgroup is .
-]]></description><link>matematik/topology/mm7052/for-exam/theory-summary.html</link><guid isPermaLink="false">Matematik/Topology/MM7052/For exam/Theory summary.md</guid><pubDate>Sat, 12 Dec 2026 19:54:57 GMT</pubDate></item><item><title><![CDATA[Finite Fields]]></title><description><![CDATA[Theorem
+]]></description><link>matematik/topology/mm7052/for-exam/theory-summary.html</link><guid isPermaLink="false">Matematik/Topology/MM7052/For exam/Theory summary.md</guid><pubDate>Sun, 13 Dec 2026 15:43:20 GMT</pubDate></item><item><title><![CDATA[Finite Fields]]></title><description><![CDATA[Theorem
 Let be a finite field. Then
 a) . contains as its prime subfield.
 b) , where .
