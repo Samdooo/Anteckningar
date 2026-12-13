@@ -1,4 +1,4 @@
-<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Anteckningar]]></title><description><![CDATA[Obsidian digital garden]]></description><link>http://github.com/dylang/node-rss</link><image><url>site-lib/media/favicon.png</url><title>Anteckningar</title><link/></image><generator>Webpage HTML Export plugin for Obsidian</generator><lastBuildDate>Sun, 13 Dec 2026 16:03:03 GMT</lastBuildDate><atom:link href="site-lib/rss.xml" rel="self" type="application/rss+xml"/><pubDate>Sun, 13 Dec 2026 16:02:59 GMT</pubDate><ttl>60</ttl><dc:creator/><item><title><![CDATA[Theory summary]]></title><description><![CDATA[Theorem
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Anteckningar]]></title><description><![CDATA[Obsidian digital garden]]></description><link>http://github.com/dylang/node-rss</link><image><url>site-lib/media/favicon.png</url><title>Anteckningar</title><link/></image><generator>Webpage HTML Export plugin for Obsidian</generator><lastBuildDate>Sun, 13 Dec 2026 20:18:27 GMT</lastBuildDate><atom:link href="site-lib/rss.xml" rel="self" type="application/rss+xml"/><pubDate>Sun, 13 Dec 2026 20:18:24 GMT</pubDate><ttl>60</ttl><dc:creator/><item><title><![CDATA[Theory summary]]></title><description><![CDATA[Theorem
 A continuous bijection is a homeomorphism it is open it is closed.
 Theorem
 A collection of subsets is a basis for some topology on iff and given and there is with .
@@ -105,7 +105,11 @@ Lemma: Square lemma
 Given continuous, and we have .
 Lemma
 Let be continuous and . For , let be the path in defined by , and let be change-of-base-point isomorphism. Then .
+Proof idea:
+We thus want to show that for loops at , , that is, Consider . Walking right in this square does at the top and at the bottom, walking down the square does both at the left and right edge since is a loop at . By the square lemma, the result follows.
 Theorem: Homotopy invariance of If is a homotopy equivalence, then is an isomorphism.
+Proof idea:
+We take for granted that is a homomorphism. Let be the homotopy inverse. By the lemma, since , for a path from to we have . Symmetrically, since , for a path from to we have . It follows from these that is surjective and injective, from which it follows that is bijective.
 Theorem
 Proof idea: Use homomorphisms induced by the projections , show injectivity and surjectivity manually.
 Theorem is a strong deformation retract of (i.e. has a strong deformation retraction from) and .
@@ -223,7 +227,7 @@ Let be a space that has a universal covering space, and let be any base point. T
 Proof idea: Uniqueness has already been shown. For existence, take some subgroup . Let be a universal cover and let with . We know that , so let be the subgroup corresponding to . We know that the action of on is a covering space action, meaning the action by is too; construct with quotient map . is constant on -orbits, so it descends to a map . Show manually that this is a covering map, and then show using the definition of the isomorphism (through the monodromy action) that .
 Corollary
 Let be a universal covering, and any base point. Given a subgroup , let be the corresponding subgroup of . Then descends to a continuous map which is a covering map whose induced subgroup is .
-]]></description><link>matematik/topology/mm7052/for-exam/theory-summary.html</link><guid isPermaLink="false">Matematik/Topology/MM7052/For exam/Theory summary.md</guid><pubDate>Sun, 13 Dec 2026 15:43:20 GMT</pubDate></item><item><title><![CDATA[Finite Fields]]></title><description><![CDATA[Theorem
+]]></description><link>matematik/topology/mm7052/for-exam/theory-summary.html</link><guid isPermaLink="false">Matematik/Topology/MM7052/For exam/Theory summary.md</guid><pubDate>Sun, 13 Dec 2026 18:17:44 GMT</pubDate></item><item><title><![CDATA[Finite Fields]]></title><description><![CDATA[Theorem
 Let be a finite field. Then
 a) . contains as its prime subfield.
 b) , where .
